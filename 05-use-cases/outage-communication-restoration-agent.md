@@ -26,12 +26,12 @@ The agent reads approved outage events and operator updates, groups affected ser
 
 - **Inputs read:** approved outage events, operator updates, and vulnerable-customer flags.
 - **Reasoning steps:** read approved outage events and operator updates → group affected service points → draft channel-specific notices → answer status questions from the same source of truth → escalate conflicting or stale restoration estimates rather than presenting an unsupported one.
-- **Tools/actions available:** read access to the outage-management system and approved operator updates; write access limited to publishing approved status facts in channel-specific formats — it may not infer restoration times or operate equipment.
+- **Tools/actions available:** read access to the outage-management system and approved operator updates; write access limited to publishing approved status facts in channel-specific formats. It may not infer restoration times or operate equipment.
 - **Output produced:** channel-specific status notices and direct answers to status questions, all traceable to an approved operator update.
 
 ## Multi-Agent Design (where relevant)
 
-A reasonable split at scale: a **fact-synthesis agent** consolidates operator updates into a single current-status source of truth, while a separate **channel-drafting agent** (or one per channel) turns that synthesized status into format-appropriate notices — keeping the accuracy-critical synthesis step isolated from channel-specific drafting variation.
+A reasonable split at scale: a **fact-synthesis agent** consolidates operator updates into a single current-status source of truth, while a separate **channel-drafting agent** (or one per channel) turns that synthesized status into format-appropriate notices, keeping the accuracy-critical synthesis step isolated from channel-specific drafting variation.
 
 ## Autonomy → Outcome Mapping
 

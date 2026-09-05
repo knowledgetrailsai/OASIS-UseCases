@@ -15,7 +15,7 @@ Producing personalized campaign content at the scale modern channels demand (mul
 
 ## Agentic Automation Opportunity
 
-Given a campaign brief and approved brand guidelines, an agent generates segment-specific content variants, checks each against brand voice and (where applicable) regulatory claim guidelines, and queues them for marketer review before publishing — with approved variants feeding a growing library the agent can draw patterns from.
+Given a campaign brief and approved brand guidelines, an agent generates segment-specific content variants, checks each against brand voice and (where applicable) regulatory claim guidelines, and queues them for marketer review before publishing. With approved variants feeding a growing library the agent can draw patterns from.
 
 ## Benefits
 
@@ -27,12 +27,12 @@ Given a campaign brief and approved brand guidelines, an agent generates segment
 
 - **Inputs read:** the campaign brief, approved brand guidelines, and the growing library of previously-approved variants.
 - **Reasoning steps:** parse the brief and target segments → generate segment-specific content variants → check each against brand voice and, where applicable, regulatory claim guidelines → queue for marketer review with the check results attached.
-- **Tools/actions available:** read access to brand and compliance guideline documents and the approved-content library; write access limited to a review queue — no autonomous publish action.
+- **Tools/actions available:** read access to brand and compliance guideline documents and the approved-content library; write access limited to a review queue, no autonomous publish action.
 - **Output produced:** segment-specific content drafts with brand/compliance check notes attached.
 
 ## Multi-Agent Design (where relevant)
 
-Worth considering once multiple channels are in scope: a **generation agent** per channel/format (email, social, ad copy) produces draft variants in that channel's idiom, feeding a **brand/compliance review agent** that checks all drafts consistently before marketer review — keeping one agent from having to be equally fluent in every channel's conventions and every regulatory nuance at once.
+Worth considering once multiple channels are in scope: a **generation agent** per channel/format (email, social, ad copy) produces draft variants in that channel's idiom, feeding a **brand/compliance review agent** that checks all drafts consistently before marketer review: keeping one agent from having to be equally fluent in every channel's conventions and every regulatory nuance at once.
 
 ## Autonomy → Outcome Mapping
 
@@ -43,8 +43,8 @@ Worth considering once multiple channels are in scope: a **generation agent** pe
 | L3 (automate, exception-routed) | Not pursued as a target | N/A | Brand-voice and regulated-claim risk keep this function at L1–L2 regardless of maturity |
 | L4 (autonomous, monitored) | Not pursued as a target | N/A | Same as above |
 
-- **Realistic starting level:** L1 — agent drafts, marketer reviews and approves every variant
-- **Potential ceiling:** L2 — agent auto-publishes low-risk variants (e.g., minor copy variations within an approved template) after a sustained quality track record
+- **Realistic starting level:** L1; agent drafts, marketer reviews and approves every variant
+- **Potential ceiling:** L2. Agent auto-publishes low-risk variants (e.g., minor copy variations within an approved template) after a sustained quality track record
 - **Why this range:** Brand voice consistency and regulated-claim accuracy both require human judgment that's costly to get wrong at scale.
 
 ## Value Signal
@@ -54,13 +54,13 @@ Worth considering once multiple channels are in scope: a **generation agent** pe
 
 ## Key Risks & Guardrails
 
-- Generated claims that are factually wrong or make regulated promises — see [Marketing risks](../02-functions/marketing.md#key-cross-cutting-risks)
+- Generated claims that are factually wrong or make regulated promises, see [Marketing risks](../02-functions/marketing.md#key-cross-cutting-risks)
 - Brand voice drift at scale without adequate human review sampling
 - In [Financial Services](../03-domains/financial-services.md), [Insurance](../03-domains/insurance.md), or [Healthcare](../03-domains/healthcare.md) contexts, a compliance review step is not optional
 
 ## Related Use Cases
 
-- [Sales Development Rep (SDR) Agent](sales-development-rep-agent.md) — related personalization pattern, different function
+- [Sales Development Rep (SDR) Agent](sales-development-rep-agent.md): related personalization pattern, different function
 
 ---
 

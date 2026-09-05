@@ -26,12 +26,12 @@ The agent proposes a ranked schedule from the work-management system, checks qua
 
 - **Inputs read:** the work-management system's open work orders, technician skills/certifications/location, parts availability, and outage priority data.
 - **Reasoning steps:** propose a ranked schedule → check qualifications and travel constraints → explain trade-offs in the proposal → update customers once the dispatcher approves → re-plan when a technician, part, or priority changes.
-- **Tools/actions available:** read access to the work-management and technician-qualification systems; write access limited to a proposed schedule and (post-approval) customer update messages — no autonomous assignment outside routine, low-risk, explicitly-bounded work.
+- **Tools/actions available:** read access to the work-management and technician-qualification systems; write access limited to a proposed schedule and (post-approval) customer update messages. No autonomous assignment outside routine, low-risk, explicitly-bounded work.
 - **Output produced:** a ranked, explained schedule proposal for dispatcher approval, and post-approval customer updates.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — schedule proposal generation is one coherent constraint-satisfaction task. Consider a separate **customer-communication agent** downstream of the approved schedule if update volume and channel variety (SMS, app, email) grow large enough to warrant decoupling that from the scheduling logic itself.
+Not needed as a default, schedule proposal generation is one coherent constraint-satisfaction task. Consider a separate **customer-communication agent** downstream of the approved schedule if update volume and channel variety (SMS, app, email) grow large enough to warrant decoupling that from the scheduling logic itself.
 
 ## Autonomy → Outcome Mapping
 

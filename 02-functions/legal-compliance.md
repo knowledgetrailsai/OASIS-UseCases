@@ -4,7 +4,7 @@
 
 ## Why This Function Is a Strong Fit — With Caveats
 
-Contract and document review are pattern-rich and time-consuming — good agentic fits at the assist/automate level. Final legal judgment and sign-off remain human-owned in virtually every organization; this function should rarely, if ever, be pushed past L2 without explicit legal sign-off on the design itself.
+Contract and document review are pattern-rich and time-consuming. Good agentic fits at the assist/automate level. Final legal judgment and sign-off remain human-owned in virtually every organization; this function should rarely, if ever, be pushed past L2 without explicit legal sign-off on the design itself.
 
 ## Use Cases in This Function
 
@@ -17,7 +17,7 @@ Contract and document review are pattern-rich and time-consuming — good agenti
 | [Research Report Disclosure Compliance Agent](../05-use-cases/research-report-disclosure-compliance-agent.md) | Continuous Monitoring & Flagging | L1 → L2 |
 | [Creative & Ad Policy Compliance Review Agent](../05-use-cases/creative-ad-policy-compliance-agent.md) | Continuous Monitoring & Flagging | L1 → L2 |
 
-Other credible patterns (regulatory change monitoring, compliance-guidance Q&A) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Other credible patterns (regulatory change monitoring, compliance-guidance Q&A) aren't yet written up as full use cases, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Domain Applicability
 
@@ -30,7 +30,7 @@ Other credible patterns (regulatory change monitoring, compliance-guidance Q&A) 
 
 ## Key Cross-Cutting Risks
 
-- Missed or misread clauses in high-value or high-risk contracts — evaluation/verification layer is not optional here
+- Missed or misread clauses in high-value or high-risk contracts: evaluation/verification layer is not optional here
 - Regulatory monitoring that misses a jurisdiction-specific update
 - **This is one of the two functions in this grid (with HR) where staying at L1–L2 is usually the right permanent posture, not just a starting point.**
 

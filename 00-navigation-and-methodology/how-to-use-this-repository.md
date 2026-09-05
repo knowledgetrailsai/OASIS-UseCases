@@ -17,10 +17,10 @@
 ## Reading Order for First-Time Readers
 
 1. [01-foundations/what-is-this-repository.md](../01-foundations/what-is-this-repository.md)
-2. [01-foundations/agentic-automation-spectrum.md](../01-foundations/agentic-automation-spectrum.md) — the maturity scale every use case is rated against
-3. [01-foundations/capabilities-and-outcomes.md](../01-foundations/capabilities-and-outcomes.md) — the capability and outcome taxonomies every use case is tagged against
-4. [01-foundations/discovering-use-cases.md](../01-foundations/discovering-use-cases.md) — how to find candidates before you ever open the grid
-5. [04-grid/opportunity-grid.md](../04-grid/opportunity-grid.md) — see the whole landscape at once
+2. [01-foundations/agentic-automation-spectrum.md](../01-foundations/agentic-automation-spectrum.md). The maturity scale every use case is rated against
+3. [01-foundations/capabilities-and-outcomes.md](../01-foundations/capabilities-and-outcomes.md), the capability and outcome taxonomies every use case is tagged against
+4. [01-foundations/discovering-use-cases.md](../01-foundations/discovering-use-cases.md): how to find candidates before you ever open the grid
+5. [04-grid/opportunity-grid.md](../04-grid/opportunity-grid.md); see the whole landscape at once
 6. Pick one or two [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) entries relevant to your role and read them in full
 
 ---

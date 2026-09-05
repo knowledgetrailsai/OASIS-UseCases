@@ -26,12 +26,12 @@ The agent detects disruption, retrieves the booking and applicable policy, ranks
 
 - **Inputs read:** the disruption event, the booking record, applicable fare/compensation policy, and available inventory across partner systems.
 - **Reasoning steps:** detect the disruption → retrieve the booking and applicable policy → rank viable alternatives → present trade-offs to the customer → book only within a customer-approved and policy-bounded envelope.
-- **Tools/actions available:** read access to booking, policy, and inventory systems; a write (booking) action limited to a customer-approved, policy-bounded alternative — idempotent to prevent duplicate bookings.
+- **Tools/actions available:** read access to booking, policy, and inventory systems; a write (booking) action limited to a customer-approved, policy-bounded alternative. Idempotent to prevent duplicate bookings.
 - **Output produced:** a set of ranked, explained alternatives, and (on customer approval) a confirmed rebooking within policy.
 
 ## Multi-Agent Design (where relevant)
 
-Worth considering where partner/inventory systems are numerous: an **inventory-search agent** per carrier/partner system retrieves options in that system's native format, feeding a **ranking-and-presentation agent** that normalizes and ranks across all sources before presenting trade-offs — rather than one agent needing native fluency in every partner's booking API.
+Worth considering where partner/inventory systems are numerous: an **inventory-search agent** per carrier/partner system retrieves options in that system's native format, feeding a **ranking-and-presentation agent** that normalizes and ranks across all sources before presenting trade-offs, rather than one agent needing native fluency in every partner's booking API.
 
 ## Autonomy → Outcome Mapping
 

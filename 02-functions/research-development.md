@@ -4,13 +4,13 @@
 
 ## Why This Function Is a Strong Fit — With Caveats
 
-R&D work is bimodal: a large share of it (literature review, protocol drafting, data tabulation, documentation) is exactly the kind of structured synthesis agentic AI handles well, while the actual scientific judgment — interpreting ambiguous results, deciding what to test next, forming a hypothesis — remains firmly human territory. The opportunity is compressing the surrounding work, not the thinking itself.
+R&D work is bimodal: a large share of it (literature review, protocol drafting, data tabulation, documentation) is exactly the kind of structured synthesis agentic AI handles well, while the actual scientific judgment. Interpreting ambiguous results, deciding what to test next, forming a hypothesis, remains firmly human territory. The opportunity is compressing the surrounding work, not the thinking itself.
 
-**In plain terms:** researchers spend a lot of time reading, summarizing, and writing up before and after the actual experiment — an agent can do a first pass on all of that, so the researcher spends more of their time on the part only they can do.
+**In plain terms:** researchers spend a lot of time reading, summarizing, and writing up before and after the actual experiment: an agent can do a first pass on all of that, so the researcher spends more of their time on the part only they can do.
 
-**For business readers:** research cycle time is frequently the real bottleneck to market — not the experiment itself, but the weeks spent on literature review before it and documentation after it. Compressing that surrounding work shortens time-to-decision without touching the part of the process that carries the most risk if rushed.
+**For business readers:** research cycle time is frequently the real bottleneck to market; not the experiment itself, but the weeks spent on literature review before it and documentation after it. Compressing that surrounding work shortens time-to-decision without touching the part of the process that carries the most risk if rushed.
 
-**For technical readers:** this typically means retrieval-augmented synthesis over literature databases and internal knowledge repositories with strict citation discipline, integration with electronic lab notebook (ELN) or lab information management system (LIMS) data for tabulation support, and drafting support for protocols and reports — never autonomous experimental design or result interpretation.
+**For technical readers:** this typically means retrieval-augmented synthesis over literature databases and internal knowledge repositories with strict citation discipline, integration with electronic lab notebook (ELN) or lab information management system (LIMS) data for tabulation support, and drafting support for protocols and reports. Never autonomous experimental design or result interpretation.
 
 ## Use Cases in This Function
 
@@ -18,7 +18,7 @@ R&D work is bimodal: a large share of it (literature review, protocol drafting, 
 |---|---|---|
 | [Literature Review & Research Synthesis Agent](../05-use-cases/literature-review-research-synthesis-agent.md) | Synthesis & Drafting | L1 |
 
-Other credible patterns (experimental protocol drafting, results tabulation, regulatory/IP submission assembly) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Other credible patterns (experimental protocol drafting, results tabulation, regulatory/IP submission assembly) aren't yet written up as full use cases, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Domain Applicability
 
@@ -30,8 +30,8 @@ Other credible patterns (experimental protocol drafting, results tabulation, reg
 
 ## Key Cross-Cutting Risks
 
-- **This function should stay at L1 as a near-permanent posture for anything feeding a publication, patent filing, or regulatory submission** — the cost of an unverified claim slipping through is high and often irreversible
-- Literature synthesis is uniquely exposed to fabricated or misattributed citations — verification against the actual source is not optional
+- **This function should stay at L1 as a near-permanent posture for anything feeding a publication, patent filing, or regulatory submission**: the cost of an unverified claim slipping through is high and often irreversible
+- Literature synthesis is uniquely exposed to fabricated or misattributed citations: verification against the actual source is not optional
 - Data provenance and reproducibility requirements are stricter here than in most business functions in this repository
 
 ---

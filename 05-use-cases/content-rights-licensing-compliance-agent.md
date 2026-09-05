@@ -10,11 +10,11 @@
 
 ## Problem / Trigger
 
-Distributing content across territories and platforms requires checking each placement against licensing windows, territorial rights, and usage restrictions — a fast-moving catalog that outpaces manual rights-clearance review.
+Distributing content across territories and platforms requires checking each placement against licensing windows, territorial rights, and usage restrictions. A fast-moving catalog that outpaces manual rights-clearance review.
 
 ## Agentic Automation Opportunity
 
-The agent checks a proposed content placement (title, territory, platform, window) against the rights database, clears placements that are fully within documented licensing terms, and flags any placement with an expired window, territorial restriction, or ambiguous rights record for a rights analyst — never itself interpreting an ambiguous contract clause.
+The agent checks a proposed content placement (title, territory, platform, window) against the rights database, clears placements that are fully within documented licensing terms, and flags any placement with an expired window, territorial restriction, or ambiguous rights record for a rights analyst, never itself interpreting an ambiguous contract clause.
 
 ## Benefits
 
@@ -26,12 +26,12 @@ The agent checks a proposed content placement (title, territory, platform, windo
 
 - **Inputs read:** the proposed content placement (title, territory, platform, window), and the rights database.
 - **Reasoning steps:** check the proposed placement against the rights database → clear placements fully within documented licensing terms → flag any placement with an expired window, territorial restriction, or ambiguous rights record for a rights analyst.
-- **Tools/actions available:** read access to the rights database; a write action limited to clearing an unambiguous match or flagging an exception — never interpreting an ambiguous contract clause itself.
+- **Tools/actions available:** read access to the rights database; a write action limited to clearing an unambiguous match or flagging an exception: never interpreting an ambiguous contract clause itself.
 - **Output produced:** a cleared placement or a flagged exception with the specific rights conflict cited.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — checking one placement against the rights database is a bounded lookup-and-compare task well within a single agent's scope, and splitting it adds coordination overhead without a clear benefit.
+Not needed as a default; checking one placement against the rights database is a bounded lookup-and-compare task well within a single agent's scope, and splitting it adds coordination overhead without a clear benefit.
 
 ## Autonomy → Outcome Mapping
 
@@ -51,7 +51,7 @@ Measure clearance accuracy against ground-truth rights records, false-clear rate
 
 ## Related Use Cases
 
-- [Contract Review & Redline Agent](contract-review-redline-agent.md) — related documented-rules review pattern
+- [Contract Review & Redline Agent](contract-review-redline-agent.md). Related documented-rules review pattern
 
 ---
 

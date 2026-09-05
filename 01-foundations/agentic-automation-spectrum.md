@@ -2,7 +2,7 @@
 
 `Home › 01-foundations › Agentic Automation Spectrum`
 
-Every use case in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) is rated against this four-level spectrum — both its **realistic starting level** and its **potential ceiling**. Skipping levels (going straight to autonomous) is usually a mistake; see [04-grid/prioritization-framework.md](../04-grid/prioritization-framework.md).
+Every use case in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) is rated against this four-level spectrum. Both its **realistic starting level** and its **potential ceiling**. Skipping levels (going straight to autonomous) is usually a mistake; see [04-grid/prioritization-framework.md](../04-grid/prioritization-framework.md).
 
 ## L1 — Assist (Co-Pilot)
 
@@ -18,7 +18,7 @@ AI executes one discrete, well-bounded task end-to-end (classification, extracti
 
 ## L3 — Agentic (Multi-Step, Exception-Escalated)
 
-AI plans and executes a multi-step workflow — reasoning, calling tools, checking its own work — escalating to a human only for exceptions or high-risk branches, per a defined threshold.
+AI plans and executes a multi-step workflow, reasoning, calling tools, checking its own work: escalating to a human only for exceptions or high-risk branches, per a defined threshold.
 
 *Example: an AI processes a standard invoice end-to-end (match PO → validate → approve), escalating only mismatches above a dollar threshold.*
 
@@ -31,8 +31,8 @@ AI operates within pre-approved policy bounds without per-task human approval, m
 ## Using This Scale
 
 - Every [use case entry](../05-use-cases/benefits-eligibility-document-verification-agent.md) states a **realistic starting level** (usually L1 or L2) and a **potential ceiling** (often L3, occasionally L4).
-- Moving up a level should follow the same lifecycle discipline as [OASIS](https://github.com/knowledgetrailsai/OASIS) — piloted, calibrated, and governed before scaling — not assumed at design time.
-- Higher levels demand proportionally more of the [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) evaluation and guardrail treatment, and more rigorous [oasis-fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum) cost/value tracking — the "Shadow Tax of Evaluation" grows with autonomy.
+- Moving up a level should follow the same lifecycle discipline as [OASIS](https://github.com/knowledgetrailsai/OASIS); piloted, calibrated, and governed before scaling. Not assumed at design time.
+- Higher levels demand proportionally more of the [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) evaluation and guardrail treatment, and more rigorous [oasis-fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum) cost/value tracking, the "Shadow Tax of Evaluation" grows with autonomy.
 
 ---
 

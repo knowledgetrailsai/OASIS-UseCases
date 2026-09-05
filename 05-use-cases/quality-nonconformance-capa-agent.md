@@ -7,11 +7,11 @@
 
 ## Problem / Trigger
 
-Non-conformance reports from inspection, testing, or customer complaints require classification, root-cause routing, and corrective/preventive action (CAPA) tracking — a documentation-heavy process that quality teams manage manually across spreadsheets and QMS modules.
+Non-conformance reports from inspection, testing, or customer complaints require classification, root-cause routing, and corrective/preventive action (CAPA) tracking. A documentation-heavy process that quality teams manage manually across spreadsheets and QMS modules.
 
 ## Agentic Automation Opportunity
 
-The agent classifies an incoming non-conformance against defect taxonomy and severity criteria, retrieves related historical NCRs and prior CAPAs for the same part/process, drafts a containment and root-cause investigation assignment, and tracks CAPA task completion against due dates — escalating recurring or safety-critical non-conformances immediately.
+The agent classifies an incoming non-conformance against defect taxonomy and severity criteria, retrieves related historical NCRs and prior CAPAs for the same part/process, drafts a containment and root-cause investigation assignment, and tracks CAPA task completion against due dates, escalating recurring or safety-critical non-conformances immediately.
 
 ## Boundary, Maturity & Value
 

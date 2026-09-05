@@ -23,11 +23,11 @@ High regulatory intensity, strong existing straight-through-processing infrastru
 
 ## Regulatory Considerations
 
-Consult jurisdiction-specific financial regulation before deploying — see the companion [Responsible-AI: Financial Services sector guidance](https://github.com/knowledgetrailsai/Responsible-AI/blob/main/11-sector-specific-ai/financial-services.md) for the applicable regulatory landscape.
+Consult jurisdiction-specific financial regulation before deploying. See the companion [Responsible-AI: Financial Services sector guidance](https://github.com/knowledgetrailsai/Responsible-AI/blob/main/11-sector-specific-ai/financial-services.md) for the applicable regulatory landscape.
 
 ## Typical Automation Posture
 
-Skews toward L2 (automate, reviewed) as the default operating level, with L3 reserved for well-understood, high-volume, low-individual-risk workflows (e.g., routine support resolution) — see the [Agentic Automation Spectrum](../01-foundations/agentic-automation-spectrum.md).
+Skews toward L2 (automate, reviewed) as the default operating level, with L3 reserved for well-understood, high-volume, low-individual-risk workflows (e.g., routine support resolution), see the [Agentic Automation Spectrum](../01-foundations/agentic-automation-spectrum.md).
 
 ---
 

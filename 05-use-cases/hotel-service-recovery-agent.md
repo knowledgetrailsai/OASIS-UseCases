@@ -26,12 +26,12 @@ The agent identifies the reservation, verifies the issue, checks property policy
 
 - **Inputs read:** the reservation record, property service-recovery policy, and guest history.
 - **Reasoning steps:** identify the reservation → verify the reported issue → check property policy and guest history → propose a remedy → create the operational task → issue only pre-authorized low-value credits.
-- **Tools/actions available:** read access to reservation and policy systems; a write action limited to creating an operational task and issuing a credit within a pre-authorized cap — no autonomous authority above that cap.
+- **Tools/actions available:** read access to reservation and policy systems; a write action limited to creating an operational task and issuing a credit within a pre-authorized cap. No autonomous authority above that cap.
 - **Output produced:** a proposed remedy, a created operational task, and (within cap) an issued credit.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — this is a single, sequential guest-recovery workflow. Not worth splitting into multiple agents given the bounded scope and the explicit low-value credit cap that already limits blast radius.
+Not needed as a default, this is a single, sequential guest-recovery workflow. Not worth splitting into multiple agents given the bounded scope and the explicit low-value credit cap that already limits blast radius.
 
 ## Autonomy → Outcome Mapping
 

@@ -4,7 +4,7 @@
 
 ## Domain Context
 
-Tightly coupled to physical supply chains and just-in-time delivery — automation errors here can halt physical production, so validation and escalation design matter more than in purely digital domains.
+Tightly coupled to physical supply chains and just-in-time delivery. Automation errors here can halt physical production, so validation and escalation design matter more than in purely digital domains.
 
 ## Most Relevant Functions
 
@@ -28,7 +28,7 @@ Generally lighter regulatory load on the administrative functions covered here; 
 
 ## Typical Automation Posture
 
-L2–L3 is typical, with recommendation-only (not autonomous execution) preferred for anything touching physical supply commitments — an autonomous reorder error has real, hard-to-reverse physical consequences.
+L2–L3 is typical, with recommendation-only (not autonomous execution) preferred for anything touching physical supply commitments, an autonomous reorder error has real, hard-to-reverse physical consequences.
 
 ---
 

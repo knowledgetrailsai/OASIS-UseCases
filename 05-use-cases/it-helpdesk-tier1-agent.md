@@ -15,7 +15,7 @@ The majority of internal IT tickets (password resets, access requests, common so
 
 ## Agentic Automation Opportunity
 
-An agent classifies incoming IT tickets, executes standard, pre-approved remediation runbooks (password reset, standard software install request, common troubleshooting steps) via API to IT systems, and escalates anything outside the defined runbook set — with all actions logged for audit.
+An agent classifies incoming IT tickets, executes standard, pre-approved remediation runbooks (password reset, standard software install request, common troubleshooting steps) via API to IT systems, and escalates anything outside the defined runbook set. With all actions logged for audit.
 
 ## Benefits
 
@@ -32,7 +32,7 @@ An agent classifies incoming IT tickets, executes standard, pre-approved remedia
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — ticket classification and runbook execution are one coherent, bounded sequence. Given this is a general-purpose function, and not a general system-administration agent, deliberately keeping it a single narrowly-scoped agent is itself a safeguard against runbook-set creep.
+Not needed as a default, ticket classification and runbook execution are one coherent, bounded sequence. Given this is a general-purpose function, and not a general system-administration agent, deliberately keeping it a single narrowly-scoped agent is itself a safeguard against runbook-set creep.
 
 ## Autonomy → Outcome Mapping
 
@@ -41,8 +41,8 @@ Not needed as a default — ticket classification and runbook execution are one 
 | L2 (automate, reviewed) | Executes standard runbooks | Human reviews low-confidence classifications | Faster resolution for confidently-classified standard tickets |
 | L3 (automate, exception-routed) | Handles the full standard runbook set autonomously | Human handles only genuine exceptions | Full standard-runbook coverage with IT time concentrated on non-standard troubleshooting |
 
-- **Realistic starting level:** L2 — agent executes standard runbooks, human reviews low-confidence classifications
-- **Potential ceiling:** L3 — agent handles the full standard runbook set autonomously, escalating genuine exceptions
+- **Realistic starting level:** L2: agent executes standard runbooks, human reviews low-confidence classifications
+- **Potential ceiling:** L3; agent handles the full standard runbook set autonomously, escalating genuine exceptions
 - **Why this range:** Very similar risk/reward profile to [Tier-1 Support Resolution](tier1-support-resolution-agent.md), but internal-facing, which somewhat lowers external reputational risk while system-access actions still warrant care.
 
 ## Value Signal
@@ -52,14 +52,14 @@ Not needed as a default — ticket classification and runbook execution are one 
 
 ## Key Risks & Guardrails
 
-- **Any action not trivially reversible should stay at L2 with human confirmation** — see [IT & Security risks](../02-functions/it-security.md#key-cross-cutting-risks)
+- **Any action not trivially reversible should stay at L2 with human confirmation**: see [IT & Security risks](../02-functions/it-security.md#key-cross-cutting-risks)
 - Agent access to IT systems is itself a privileged-access surface requiring the same governance as any privileged account
-- Runbook actions must be scoped narrowly — this is not a general system-administration agent
+- Runbook actions must be scoped narrowly. This is not a general system-administration agent
 
 ## Related Use Cases
 
-- [Tier-1 Support Resolution Agent](tier1-support-resolution-agent.md) — closely related pattern, external-facing
-- [Employee Onboarding Agent](employee-onboarding-agent.md) — shares the IT provisioning touchpoint
+- [Tier-1 Support Resolution Agent](tier1-support-resolution-agent.md), closely related pattern, external-facing
+- [Employee Onboarding Agent](employee-onboarding-agent.md): shares the IT provisioning touchpoint
 
 ---
 

@@ -8,10 +8,10 @@ A structured catalog of agentic AI automation opportunities, organized as a grid
 
 ## What This Is Not
 
-- **Not a vendor or tool comparison.** No specific products are recommended — this is pattern-level, not implementation-level.
+- **Not a vendor or tool comparison.** No specific products are recommended. This is pattern-level, not implementation-level.
 - **Not a build guide.** Once a use case is selected, [OASIS](https://github.com/knowledgetrailsai/OASIS) governs delivery and [oasis-fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum) governs its economics.
 - **Not a risk/compliance framework.** Each use case flags key risks, but full risk treatment lives in [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI).
-- **Not exhaustive.** The grid covers common, well-evidenced patterns as a starting point — see [CONTRIBUTING.md](../CONTRIBUTING.md) to extend it.
+- **Not exhaustive.** The grid covers common, well-evidenced patterns as a starting point, see [CONTRIBUTING.md](../CONTRIBUTING.md) to extend it.
 
 ## Who This Is For
 

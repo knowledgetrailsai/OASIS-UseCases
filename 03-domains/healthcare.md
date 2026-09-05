@@ -27,7 +27,7 @@ Patient data handling, clinical communication boundaries, and credentialing requ
 
 ## Typical Automation Posture
 
-Administrative/operational workflows can reach L2–L3. Anything adjacent to clinical judgment or patient-facing medical communication should stay at L1 (assist only) pending explicit clinical and regulatory review — this repository does not evaluate that boundary for you.
+Administrative/operational workflows can reach L2–L3. Anything adjacent to clinical judgment or patient-facing medical communication should stay at L1 (assist only) pending explicit clinical and regulatory review. This repository does not evaluate that boundary for you.
 
 ---
 

@@ -26,9 +26,9 @@ New to this repository? Read [00-navigation-and-methodology/how-to-use-this-repo
 - [Principles](01-foundations/principles.md)
 - [The Agentic Automation Spectrum (L1–L4)](01-foundations/agentic-automation-spectrum.md)
 - [Capabilities & Outcomes](01-foundations/capabilities-and-outcomes.md): the capability taxonomy and outcome categories every use case is tagged against
-- [Discovering Use Cases](01-foundations/discovering-use-cases.md) — process analysis, workshops, shadowing, and other discovery methods, aligned to OASIS Phase 1
+- [Discovering Use Cases](01-foundations/discovering-use-cases.md). Process analysis, workshops, shadowing, and other discovery methods, aligned to OASIS Phase 1
 - [Use-Case Anatomy](01-foundations/use-case-anatomy.md), covering how to turn an idea into a bounded workflow
-- [Evaluation & Rollout](01-foundations/evaluation-and-rollout.md) — test layers, launch gates, and autonomy progression
+- [Evaluation & Rollout](01-foundations/evaluation-and-rollout.md), test layers, launch gates, and autonomy progression
 
 ### 02 · Functions (the common patterns)
 - [Purchasing & Procurement](02-functions/purchasing-procurement.md)
@@ -65,11 +65,11 @@ New to this repository? Read [00-navigation-and-methodology/how-to-use-this-repo
 - [Advertising & Media](03-domains/advertising-media.md)
 
 ### 04 · Grid
-- [The Opportunity Grid](04-grid/opportunity-grid.md) — the full function × domain matrix
+- [The Opportunity Grid](04-grid/opportunity-grid.md): the full function × domain matrix
 - [Prioritization Framework](04-grid/prioritization-framework.md)
 
 ### 05 · Use Cases
-46 detailed entries spanning the common function patterns plus domain-exclusive workflows. See [05-use-cases/](05-use-cases/benefits-eligibility-document-verification-agent.md) for the full list. Domain-exclusive entries are intentionally not forced into the general grid. Newer entries also carry a "Who This Is For" section (plain-language / business / technical summaries) and a KPIs Influenced section — see the [use case template](templates/use-case-template.md).
+46 detailed entries spanning the common function patterns plus domain-exclusive workflows. See [05-use-cases/](05-use-cases/benefits-eligibility-document-verification-agent.md) for the full list. Domain-exclusive entries are intentionally not forced into the general grid. Newer entries also carry a "Who This Is For" section (plain-language / business / technical summaries) and a KPIs Influenced section; see the [use case template](templates/use-case-template.md).
 
 ### Glossary & Templates
 - [Glossary](glossary/glossary.md)
@@ -96,17 +96,17 @@ Nexus is the cross-cutting opportunity catalog feeding [OASIS](https://github.co
 - **[Forge](https://github.com/knowledgetrailsai/Forge)** (Chapter 15): data and knowledge engineering, where a use case's data dependencies are scoped.
 - **[Loom](https://github.com/knowledgetrailsai/Loom)** (Chapter 16): human-AI workflow, where a use case's human-in-the-loop shape is decided.
 - **[Helm](https://github.com/knowledgetrailsai/HELM)** (Chapters 17/18/19/21/26): deployment, operations, and AgentOps once the use case ships.
-- **[Verity](https://github.com/knowledgetrailsai/Verity)** (Chapter 18) — the deep evaluation and reliability methodology.
+- **[Verity](https://github.com/knowledgetrailsai/Verity)** (Chapter 18). The deep evaluation and reliability methodology.
 - **[Compass](https://github.com/knowledgetrailsai/responsible-ai)** (Chapters 19–20): responsible AI, security, and regulatory compliance.
-- **[Fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum)** (Chapter 22) — cost and value tracking once the use case is in production.
+- **[Fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum)** (Chapter 22), cost and value tracking once the use case is in production.
 
 ## Contributing
 
-This is a living catalog — see [CONTRIBUTING.md](CONTRIBUTING.md). New use cases, domain-specific variants, and grid corrections are especially welcome.
+This is a living catalog: see [CONTRIBUTING.md](CONTRIBUTING.md). New use cases, domain-specific variants, and grid corrections are especially welcome.
 
 ## Disclaimer
 
-Every use case's Value Signal is a plausible hypothesis, not a committed business case (see [Principles](01-foundations/principles.md#value-signal-not-a-value-case)). Every use case's Key Risks section is a starting flag, not a complete risk assessment — see [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) for full treatment before deployment.
+Every use case's Value Signal is a plausible hypothesis, not a committed business case (see [Principles](01-foundations/principles.md#value-signal-not-a-value-case)). Every use case's Key Risks section is a starting flag, not a complete risk assessment; see [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) for full treatment before deployment.
 
 ## License
 
@@ -114,6 +114,6 @@ Licensed under [CC BY-SA 4.0](https://github.com/knowledgetrailsai/OASIS/blob/ma
 
 ## About Us
 
-**Shripadraj Mujumdar** is an Agentic AI & Automation Strategist, Advisor, and Responsible AI Expert with 28+ years of experience in enterprise architecture and AI-driven transformation, including deep hands-on work in Agentic AI, Generative AI, and enterprise data and knowledge platforms. His practice spans designing multi-agent systems, knowledge-graph and RAG architectures, accelerated delivery capabilities, and Responsible AI governance frameworks aligned to global regulatory standards. This methodology ecosystem distills that practitioner experience — architecture, delivery, evaluation, governance, and economics — into a single, reusable body of work.
+**Shripadraj Mujumdar** is an Agentic AI & Automation Strategist, Advisor, and Responsible AI Expert with 28+ years of experience in enterprise architecture and AI-driven transformation, including deep hands-on work in Agentic AI, Generative AI, and enterprise data and knowledge platforms. His practice spans designing multi-agent systems, knowledge-graph and RAG architectures, accelerated delivery capabilities, and Responsible AI governance frameworks aligned to global regulatory standards. This methodology ecosystem distills that practitioner experience. Architecture, delivery, evaluation, governance, and economics, into a single, reusable body of work.
 
 **Ankit Mirajkar** is a Data & AI Architect and technology consultant specializing in modern data platforms, enterprise data architecture, and Agentic AI. His expertise spans scalable data engineering, AI-ready data platforms, Generative AI, and cloud technologies, with a strong focus on turning complex data challenges into practical, production-ready solutions. He also works at the intersection of architecture, technology strategy, and innovation to help organizations build intelligent, scalable data ecosystems.

@@ -11,11 +11,11 @@
 
 ## Problem / Trigger
 
-Generating an accurate quote or proposal for a configurable product/service requires pulling pricing rules, discount policy, and product configuration into a coherent document — a slow, error-prone manual process, especially for complex configurations.
+Generating an accurate quote or proposal for a configurable product/service requires pulling pricing rules, discount policy, and product configuration into a coherent document. A slow, error-prone manual process, especially for complex configurations.
 
 ## Agentic Automation Opportunity
 
-Given deal parameters (product configuration, volume, term), an agent generates a compliant quote by querying the pricing/CPQ system directly, applies discount policy correctly, and drafts the accompanying proposal document — flagging any configuration or discount request outside standard policy for human approval rather than silently applying it.
+Given deal parameters (product configuration, volume, term), an agent generates a compliant quote by querying the pricing/CPQ system directly, applies discount policy correctly, and drafts the accompanying proposal document, flagging any configuration or discount request outside standard policy for human approval rather than silently applying it.
 
 ## Benefits
 
@@ -27,12 +27,12 @@ Given deal parameters (product configuration, volume, term), an agent generates 
 
 - **Inputs read:** deal parameters (product configuration, volume, term), the pricing/CPQ system, and discount policy.
 - **Reasoning steps:** query the pricing/CPQ system directly for the given configuration → apply discount policy → draft the accompanying proposal document → flag any configuration or discount request outside standard policy for human approval.
-- **Tools/actions available:** read access to the CPQ/pricing system; write access limited to drafting a quote and proposal document — no autonomous send action, and no discount application outside documented policy.
+- **Tools/actions available:** read access to the CPQ/pricing system; write access limited to drafting a quote and proposal document: no autonomous send action, and no discount application outside documented policy.
 - **Output produced:** a compliant quote and proposal document, or a flagged exception for human approval.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — pricing lookup and proposal drafting are a short, sequential chain best kept in one agent's context so the proposal document and the quote numbers never drift out of sync with each other.
+Not needed as a default; pricing lookup and proposal drafting are a short, sequential chain best kept in one agent's context so the proposal document and the quote numbers never drift out of sync with each other.
 
 ## Autonomy → Outcome Mapping
 
@@ -41,8 +41,8 @@ Not needed as a default — pricing lookup and proposal drafting are a short, se
 | L2 (automate, reviewed) | Generates full quotes within standard policy | Human approves exceptions | Faster quote turnaround for standard-policy deals |
 | L3 (automate, exception-routed) | Handles the full standard-policy quote lifecycle end-to-end | Human handles only exceptions | Faster quote-to-close across the standard-policy majority of deals, sales ops time concentrated on exceptions |
 
-- **Realistic starting level:** L2 — agent generates full quotes within standard policy, human approves exceptions
-- **Potential ceiling:** L3 — agent handles full standard-policy quote lifecycle end-to-end, only exceptions reach a human
+- **Realistic starting level:** L2. Agent generates full quotes within standard policy, human approves exceptions
+- **Potential ceiling:** L3, agent handles full standard-policy quote lifecycle end-to-end, only exceptions reach a human
 - **Why this range:** Pricing errors have direct revenue impact but standard-policy quotes are well-bounded and low-risk once validated.
 
 ## Value Signal
@@ -52,7 +52,7 @@ Not needed as a default — pricing lookup and proposal drafting are a short, se
 
 ## Key Risks & Guardrails
 
-- Pricing/quote errors in configurable, high-value proposals — see [Sales risks](../02-functions/sales.md#key-cross-cutting-risks)
+- Pricing/quote errors in configurable, high-value proposals: see [Sales risks](../02-functions/sales.md#key-cross-cutting-risks)
 - Discount policy exceptions applied without the appropriate approval
 - Configuration errors that create unfulfillable commitments
 

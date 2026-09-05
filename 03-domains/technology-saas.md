@@ -4,7 +4,7 @@
 
 ## Domain Context
 
-Typically the most agentic-AI-mature domain — high-velocity, data-rich systems (CRM, product usage telemetry, support platforms) and organizational appetite for automation make this domain a common proving ground before patterns spread to other industries.
+Typically the most agentic-AI-mature domain. High-velocity, data-rich systems (CRM, product usage telemetry, support platforms) and organizational appetite for automation make this domain a common proving ground before patterns spread to other industries.
 
 ## Most Relevant Functions
 
@@ -27,7 +27,7 @@ Generally lighter regulatory load than financial services or healthcare, though 
 
 ## Typical Automation Posture
 
-Strong candidate domain for reaching L3, and selectively L4 in narrow, well-instrumented workflows — this domain typically has the observability maturity (per [oasis-fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum)) to support higher autonomy safely.
+Strong candidate domain for reaching L3, and selectively L4 in narrow, well-instrumented workflows, this domain typically has the observability maturity (per [oasis-fulcrum](https://github.com/knowledgetrailsai/oasis-fulcrum)) to support higher autonomy safely.
 
 ---
 

@@ -7,17 +7,17 @@
 
 ## Who This Is For
 
-- **In plain terms:** before running an experiment, a researcher has to find out what's already known — reading dozens or hundreds of papers to see what's been tried, what worked, and what the open questions are. This agent does the first pass of that reading and hands the researcher an organized, fully-cited summary instead of a stack of PDFs.
-- **For business readers:** literature review is a real bottleneck in research cycle time — weeks spent reading before a single experiment gets designed. Compressing that phase shortens time-to-first-experiment without touching the part of the process (hypothesis generation, experimental design, result interpretation) that actually determines research quality and carries the most risk if automated carelessly.
-- **For technical readers:** this is a retrieval-augmented synthesis system over literature databases and internal knowledge repositories, with strict citation discipline — every claim in the output must trace to a specific, real source the researcher can verify. It does not generate novel hypotheses or draw conclusions beyond what the source literature states; it organizes and summarizes what already exists.
+- **In plain terms:** before running an experiment, a researcher has to find out what's already known. Reading dozens or hundreds of papers to see what's been tried, what worked, and what the open questions are. This agent does the first pass of that reading and hands the researcher an organized, fully-cited summary instead of a stack of PDFs.
+- **For business readers:** literature review is a real bottleneck in research cycle time, weeks spent reading before a single experiment gets designed. Compressing that phase shortens time-to-first-experiment without touching the part of the process (hypothesis generation, experimental design, result interpretation) that actually determines research quality and carries the most risk if automated carelessly.
+- **For technical readers:** this is a retrieval-augmented synthesis system over literature databases and internal knowledge repositories, with strict citation discipline: every claim in the output must trace to a specific, real source the researcher can verify. It does not generate novel hypotheses or draw conclusions beyond what the source literature states; it organizes and summarizes what already exists.
 
 ## Problem / Trigger
 
-Starting a new research question or protocol requires synthesizing existing literature to understand prior work, methods used, and open gaps — a time-consuming manual process that scales poorly as publication volume grows, and one where an incomplete review risks duplicating known work or missing a critical prior finding.
+Starting a new research question or protocol requires synthesizing existing literature to understand prior work, methods used, and open gaps; a time-consuming manual process that scales poorly as publication volume grows, and one where an incomplete review risks duplicating known work or missing a critical prior finding.
 
 ## Agentic Automation Opportunity
 
-Given a research question or topic, the agent searches literature databases and approved internal repositories, retrieves and summarizes the relevant body of work, organizes findings by theme or methodology, and produces a structured synthesis with full citations — flagging any claim it cannot trace to a specific source rather than presenting it as established. The researcher verifies the synthesis against the underlying sources before relying on it for experimental design.
+Given a research question or topic, the agent searches literature databases and approved internal repositories, retrieves and summarizes the relevant body of work, organizes findings by theme or methodology, and produces a structured synthesis with full citations. Flagging any claim it cannot trace to a specific source rather than presenting it as established. The researcher verifies the synthesis against the underlying sources before relying on it for experimental design.
 
 ## Workflow Boundary
 
@@ -25,7 +25,7 @@ Given a research question or topic, the agent searches literature databases and 
 
 **Systems and evidence consulted:** Licensed literature databases, internal knowledge repositories and prior lab reports (where access is authorized), and citation-verification lookups.
 
-**Outputs and allowed actions:** A structured, fully-cited literature synthesis document. No autonomous action beyond producing the document — it is never submitted, published, or relied upon without researcher review.
+**Outputs and allowed actions:** A structured, fully-cited literature synthesis document. No autonomous action beyond producing the document, it is never submitted, published, or relied upon without researcher review.
 
 **Human owner / approval point:** The requesting researcher verifies every substantive claim against its cited source before using the synthesis in any protocol, submission, or publication.
 
@@ -35,12 +35,12 @@ Given a research question or topic, the agent searches literature databases and 
 
 ## Automation Maturity
 
-- **Realistic starting level:** L1 — agent drafts and organizes, researcher verifies every claim against source
-- **Potential ceiling:** L1, as a near-permanent posture — the verification step is not a maturity gate to grow past, it's a structural requirement of research integrity
+- **Realistic starting level:** L1: agent drafts and organizes, researcher verifies every claim against source
+- **Potential ceiling:** L1, as a near-permanent posture; the verification step is not a maturity gate to grow past, it's a structural requirement of research integrity
 - **Why this range:** The cost of an unverified or fabricated citation slipping into a publication or regulatory submission is high and often irreversible, making this one of the functions in this repository where the ceiling and floor are close together by design.
 
 _Indicative scale:_
-`L1 (assist) ●○ — L2 (automate, reviewed) — L3 (automate, exception-routed) — L4 (autonomous, monitored)`
+`L1 (assist) ●○. L2 (automate, reviewed), L3 (automate, exception-routed): L4 (autonomous, monitored)`
 
 ## Value Signal
 
@@ -69,13 +69,13 @@ _Indicative scale:_
 
 ## Key Risks & Guardrails
 
-- **Fabricated or misattributed citations are the defining risk of this use case** — every claim must be independently verifiable against a real, checkable source, with zero tolerance for confident fabrication
-- Incomplete database access can create a false sense of thoroughness — the synthesis should state its search scope explicitly, not imply exhaustiveness it didn't achieve
-- Research integrity norms (attribution, reproducibility) apply to agent-assisted work exactly as they do to unassisted work — the agent's contribution should be attributable, not laundered into the researcher's own voice unexamined
+- **Fabricated or misattributed citations are the defining risk of this use case**: every claim must be independently verifiable against a real, checkable source, with zero tolerance for confident fabrication
+- Incomplete database access can create a false sense of thoroughness; the synthesis should state its search scope explicitly, not imply exhaustiveness it didn't achieve
+- Research integrity norms (attribution, reproducibility) apply to agent-assisted work exactly as they do to unassisted work. The agent's contribution should be attributable, not laundered into the researcher's own voice unexamined
 
 ## Related Use Cases
 
-- [Contract Review & Redline Agent](contract-review-redline-agent.md) — related documented-source review pattern, different stakes profile
+- [Contract Review & Redline Agent](contract-review-redline-agent.md), related documented-source review pattern, different stakes profile
 
 ---
 

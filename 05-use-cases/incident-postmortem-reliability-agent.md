@@ -7,17 +7,17 @@
 
 ## Who This Is For
 
-- **In plain terms:** after a system outage or incident, someone has to write up what happened, pulling together timelines, logs, and Slack threads into a coherent postmortem — a task that's important but often gets rushed or delayed because everyone wants to move on to fixing the actual problem. This agent drafts the first version from the available evidence, so the engineering team edits and adds judgment instead of starting from a blank page.
-- **For business readers:** postmortem quality directly affects whether the same incident happens again — a rushed or incomplete writeup means the real root cause and follow-up actions get lost. Making the drafting step faster increases the chance a thorough postmortem actually gets written.
-- **For technical readers:** this means integration with incident-management tooling, logging/observability platforms, and chat history for the incident channel — assembling a timeline and draft root-cause narrative from available evidence, with the engineering team verifying and completing the analysis.
+- **In plain terms:** after a system outage or incident, someone has to write up what happened, pulling together timelines, logs, and Slack threads into a coherent postmortem. A task that's important but often gets rushed or delayed because everyone wants to move on to fixing the actual problem. This agent drafts the first version from the available evidence, so the engineering team edits and adds judgment instead of starting from a blank page.
+- **For business readers:** postmortem quality directly affects whether the same incident happens again, a rushed or incomplete writeup means the real root cause and follow-up actions get lost. Making the drafting step faster increases the chance a thorough postmortem actually gets written.
+- **For technical readers:** this means integration with incident-management tooling, logging/observability platforms, and chat history for the incident channel: assembling a timeline and draft root-cause narrative from available evidence, with the engineering team verifying and completing the analysis.
 
 ## Problem / Trigger
 
-Writing a thorough incident postmortem requires reconstructing a timeline from multiple systems (monitoring, logs, chat, ticketing) and drafting a root-cause narrative — valuable but time-consuming work that competes with the pressure to move on once an incident is resolved, often resulting in a thin or delayed writeup.
+Writing a thorough incident postmortem requires reconstructing a timeline from multiple systems (monitoring, logs, chat, ticketing) and drafting a root-cause narrative; valuable but time-consuming work that competes with the pressure to move on once an incident is resolved, often resulting in a thin or delayed writeup.
 
 ## Agentic Automation Opportunity
 
-Following an incident's resolution, the agent assembles a timeline from monitoring, logging, and incident-channel data, drafts a first-pass narrative of what happened and a candidate root-cause hypothesis, and structures it into the team's postmortem template — the engineering team verifies, corrects, and completes the root-cause analysis and action items.
+Following an incident's resolution, the agent assembles a timeline from monitoring, logging, and incident-channel data, drafts a first-pass narrative of what happened and a candidate root-cause hypothesis, and structures it into the team's postmortem template. The engineering team verifies, corrects, and completes the root-cause analysis and action items.
 
 ## Boundary, Maturity & Value
 
@@ -27,7 +27,7 @@ Following an incident's resolution, the agent assembles a timeline from monitori
 - **Exceptions:** Any incident involving a security breach, data loss, or customer-data exposure routes through the security incident-response process rather than the standard postmortem flow.
 
 _Indicative scale:_
-`L1 (assist) ●○ — L2 (automate, reviewed) — L3 (automate, exception-routed) — L4 (autonomous, monitored)`
+`L1 (assist) ●○, L2 (automate, reviewed): L3 (automate, exception-routed); L4 (autonomous, monitored)`
 
 ## KPIs Influenced
 
@@ -36,14 +36,14 @@ _Indicative scale:_
 
 ## Key Risks & Guardrails
 
-- A confidently wrong root-cause hypothesis in a draft can anchor the team's thinking — the draft must be clearly labeled as a starting hypothesis, not a conclusion
+- A confidently wrong root-cause hypothesis in a draft can anchor the team's thinking. The draft must be clearly labeled as a starting hypothesis, not a conclusion
 - Security-relevant incidents need a materially different process (and different data handling) than standard reliability postmortems
-- Blameless-postmortem culture depends on how incidents are described — the agent's narrative must describe events and systems, not attribute fault to individuals
+- Blameless-postmortem culture depends on how incidents are described, the agent's narrative must describe events and systems, not attribute fault to individuals
 
 ## Related Use Cases
 
-- [Self-Service Analytics & Insight Drafting Agent](self-service-analytics-insight-agent.md) — related evidence-synthesis-and-draft pattern
-- [Continuous Controls Testing Agent](continuous-controls-testing-agent.md) — related exhaustive-evidence pattern, different function
+- [Self-Service Analytics & Insight Drafting Agent](self-service-analytics-insight-agent.md): related evidence-synthesis-and-draft pattern
+- [Continuous Controls Testing Agent](continuous-controls-testing-agent.md); related exhaustive-evidence pattern, different function
 
 ---
 

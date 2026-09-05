@@ -4,7 +4,7 @@
 
 ## Domain Context
 
-Very high customer volume with subscription/contract dynamics similar to SaaS, plus network/field operations logistics — a domain that spans both high-volume support automation and physical operations coordination.
+Very high customer volume with subscription/contract dynamics similar to SaaS, plus network/field operations logistics. A domain that spans both high-volume support automation and physical operations coordination.
 
 ## Most Relevant Functions
 
@@ -27,7 +27,7 @@ Consumer protection and content regulation vary significantly by jurisdiction an
 
 ## Typical Automation Posture
 
-Similar profile to [Retail & CPG](retail-cpg.md) — high volume supports reaching L3 in support workflows, with churn-prevention patterns (see [Customer Relations & Support: Churn Prevention Agent](../05-use-cases/churn-prevention-agent.md)) particularly well-suited to this domain's subscription dynamics.
+Similar profile to [Retail & CPG](retail-cpg.md), high volume supports reaching L3 in support workflows, with churn-prevention patterns (see [Customer Relations & Support: Churn Prevention Agent](../05-use-cases/churn-prevention-agent.md)) particularly well-suited to this domain's subscription dynamics.
 
 ---
 

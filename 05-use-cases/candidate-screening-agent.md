@@ -11,17 +11,17 @@
 
 ## Problem / Trigger
 
-Resume screening and interview scheduling consume significant recruiter time on high-volume, early-stage steps before a candidate has had substantive human engagement — while also being the stage where inconsistent, undocumented judgment creates the most fairness risk.
+Resume screening and interview scheduling consume significant recruiter time on high-volume, early-stage steps before a candidate has had substantive human engagement. While also being the stage where inconsistent, undocumented judgment creates the most fairness risk.
 
 ## Agentic Automation Opportunity
 
-An agent screens incoming applications against explicitly documented, role-specific criteria (not learned/inferred criteria), surfaces a structured summary for every candidate — not just top matches — and handles interview scheduling logistics once a human has made the advance/reject decision.
+An agent screens incoming applications against explicitly documented, role-specific criteria (not learned/inferred criteria), surfaces a structured summary for every candidate, not just top matches, and handles interview scheduling logistics once a human has made the advance/reject decision.
 
-**Deliberately scoped narrower than typical:** this use case keeps the advance/reject decision with a human for every candidate, not just a sample, given the fairness stakes involved — see Key Risks below.
+**Deliberately scoped narrower than typical:** this use case keeps the advance/reject decision with a human for every candidate, not just a sample, given the fairness stakes involved; see Key Risks below.
 
 ## Benefits
 
-- **For the recruiter:** every candidate arrives with a structured, consistent summary against role criteria instead of an unstructured resume — less time spent re-deriving the same comparison for each applicant.
+- **For the recruiter:** every candidate arrives with a structured, consistent summary against role criteria instead of an unstructured resume. Less time spent re-deriving the same comparison for each applicant.
 - **For the business:** faster time-to-interview and a documented, consistent screening basis that's easier to defend if a hiring decision is ever questioned.
 - **For the candidate:** every applicant gets a real, criteria-based look rather than being filtered out by an unreviewed keyword match.
 
@@ -34,7 +34,7 @@ An agent screens incoming applications against explicitly documented, role-speci
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — summarization against documented criteria and scheduling logistics are sequential, not independently complex enough to warrant separate agents. Keep this as a single, narrowly-scoped agent given the fairness stakes involved (see Key Risks below) — splitting roles here adds coordination risk without a clear benefit.
+Not needed as a default, summarization against documented criteria and scheduling logistics are sequential, not independently complex enough to warrant separate agents. Keep this as a single, narrowly-scoped agent given the fairness stakes involved (see Key Risks below): splitting roles here adds coordination risk without a clear benefit.
 
 ## Autonomy → Outcome Mapping
 
@@ -45,9 +45,9 @@ Not needed as a default — summarization against documented criteria and schedu
 | L3 (automate, exception-routed) | Not pursued for the screening decision itself | N/A | Screening decisions should not exceed L1 without explicit legal and fairness review |
 | L4 (autonomous, monitored) | Not pursued | N/A | Same as above |
 
-- **Realistic starting level:** L1 — agent summarizes and structures, human makes every screening decision
-- **Potential ceiling:** L2 — agent handles scheduling logistics autonomously once a decision is made; **screening decisions themselves should not exceed L1** without explicit legal and fairness review
-- **Why this range:** This is the highest-stakes bias/fairness risk in this repository — see [HR & People risks](../02-functions/hr-people.md#key-cross-cutting-risks).
+- **Realistic starting level:** L1; agent summarizes and structures, human makes every screening decision
+- **Potential ceiling:** L2. Agent handles scheduling logistics autonomously once a decision is made; **screening decisions themselves should not exceed L1** without explicit legal and fairness review
+- **Why this range:** This is the highest-stakes bias/fairness risk in this repository, see [HR & People risks](../02-functions/hr-people.md#key-cross-cutting-risks).
 
 ## Value Signal
 
@@ -56,7 +56,7 @@ Not needed as a default — summarization against documented criteria and schedu
 
 ## Key Risks & Guardrails
 
-- **Highest bias/fairness risk in this repository.** Any screening automation must be treated as high-risk under [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) fairness and bias guidance, with human review of every decision — not a sample.
+- **Highest bias/fairness risk in this repository.** Any screening automation must be treated as high-risk under [Responsible-AI](https://github.com/knowledgetrailsai/Responsible-AI) fairness and bias guidance, with human review of every decision: not a sample.
 - Employment law varies materially by jurisdiction
 - Personal and sensitive candidate data handling
 

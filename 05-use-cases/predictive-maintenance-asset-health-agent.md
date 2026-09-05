@@ -7,17 +7,17 @@
 
 ## Who This Is For
 
-- **In plain terms:** heavy equipment — pumps, compressors, drilling rigs, conveyors — sends off warning signs before it fails, but those signs are scattered across sensor logs, inspection notes, and maintenance history that no one has time to cross-check for every asset, every day. This agent does that cross-checking continuously and tells a reliability engineer which assets need attention first, with the evidence attached.
-- **For business readers:** unplanned equipment failure in this domain is expensive in a way that's easy to underestimate — it's not just repair cost, it's lost production, safety exposure, and sometimes contractual penalties for missed delivery. Shifting even a portion of maintenance from reactive (fix it when it breaks) or purely calendar-based (fix it on a schedule whether it needs it or not) to condition-based (fix it when the evidence says it needs it) is one of the more well-established ROI stories in industrial automation — the challenge is usually data quality and organizational trust in the recommendation, not the underlying technique.
-- **For technical readers:** the agent reads historian/SCADA time-series data, CMMS/EAM maintenance history, and inspection records (all read-only — no write path to control systems), applies documented degradation and failure-mode indicators per asset class, and produces a ranked asset-risk list with the specific evidence behind each ranking. It does not compute a physics-based remaining-useful-life model itself unless one already exists as a validated input; it synthesizes and prioritizes signals a human would otherwise have to assemble manually.
+- **In plain terms:** heavy equipment. Pumps, compressors, drilling rigs, conveyors, sends off warning signs before it fails, but those signs are scattered across sensor logs, inspection notes, and maintenance history that no one has time to cross-check for every asset, every day. This agent does that cross-checking continuously and tells a reliability engineer which assets need attention first, with the evidence attached.
+- **For business readers:** unplanned equipment failure in this domain is expensive in a way that's easy to underestimate: it's not just repair cost, it's lost production, safety exposure, and sometimes contractual penalties for missed delivery. Shifting even a portion of maintenance from reactive (fix it when it breaks) or purely calendar-based (fix it on a schedule whether it needs it or not) to condition-based (fix it when the evidence says it needs it) is one of the more well-established ROI stories in industrial automation; the challenge is usually data quality and organizational trust in the recommendation, not the underlying technique.
+- **For technical readers:** the agent reads historian/SCADA time-series data, CMMS/EAM maintenance history, and inspection records (all read-only. No write path to control systems), applies documented degradation and failure-mode indicators per asset class, and produces a ranked asset-risk list with the specific evidence behind each ranking. It does not compute a physics-based remaining-useful-life model itself unless one already exists as a validated input; it synthesizes and prioritizes signals a human would otherwise have to assemble manually.
 
 ## Problem / Trigger
 
-Reliability and maintenance teams are responsible for far more assets than they can proactively inspect and cross-reference against operating history, so most maintenance ends up either reactive (after failure) or calendar-based (regardless of actual condition) — both of which either cost more in downtime or waste maintenance budget on assets that didn't need it yet.
+Reliability and maintenance teams are responsible for far more assets than they can proactively inspect and cross-reference against operating history, so most maintenance ends up either reactive (after failure) or calendar-based (regardless of actual condition), both of which either cost more in downtime or waste maintenance budget on assets that didn't need it yet.
 
 ## Agentic Automation Opportunity
 
-The agent continuously ingests sensor/historian data, inspection findings, and maintenance history for the covered asset population, applies documented degradation indicators and failure-mode patterns per asset class, and generates a prioritized asset-risk list with supporting evidence — feeding directly into the maintenance planner's work-order queue for human review and scheduling, never triggering a physical maintenance action or equipment shutdown itself.
+The agent continuously ingests sensor/historian data, inspection findings, and maintenance history for the covered asset population, applies documented degradation indicators and failure-mode patterns per asset class, and generates a prioritized asset-risk list with supporting evidence: feeding directly into the maintenance planner's work-order queue for human review and scheduling, never triggering a physical maintenance action or equipment shutdown itself.
 
 ## Workflow Boundary
 
@@ -35,12 +35,12 @@ The agent continuously ingests sensor/historian data, inspection findings, and m
 
 ## Automation Maturity
 
-- **Realistic starting level:** L1 — agent surfaces ranked risk and evidence, human plans and schedules all maintenance
-- **Potential ceiling:** L2 — agent auto-drafts work orders for planner approval at scale once the ranking model is validated against actual failure outcomes; L3+ (autonomous scheduling) is not a realistic target given physical and safety consequences
-- **Why this range:** Ground truth (did the predicted failure mode actually occur) is only knowable after the fact, and the cost of a missed prediction or a false alarm both carry real operational weight — this keeps the function at recommendation-level even at maturity.
+- **Realistic starting level:** L1; agent surfaces ranked risk and evidence, human plans and schedules all maintenance
+- **Potential ceiling:** L2. Agent auto-drafts work orders for planner approval at scale once the ranking model is validated against actual failure outcomes; L3+ (autonomous scheduling) is not a realistic target given physical and safety consequences
+- **Why this range:** Ground truth (did the predicted failure mode actually occur) is only knowable after the fact, and the cost of a missed prediction or a false alarm both carry real operational weight, this keeps the function at recommendation-level even at maturity.
 
 _Indicative scale:_
-`L1 (assist) ● — L2 (automate, reviewed) ○ — L3 (automate, exception-routed) — L4 (autonomous, monitored)`
+`L1 (assist) ●: L2 (automate, reviewed) ○; L3 (automate, exception-routed). L4 (autonomous, monitored)`
 
 ## Value Signal
 
@@ -69,14 +69,14 @@ _Indicative scale:_
 
 ## Key Risks & Guardrails
 
-- A missed failure prediction can have safety and production consequences well beyond typical business-process risk — this function needs proportionally higher validation rigor than most in this repository
+- A missed failure prediction can have safety and production consequences well beyond typical business-process risk, this function needs proportionally higher validation rigor than most in this repository
 - Alert fatigue from poorly-tuned thresholds erodes trust and gets the whole system ignored
 - OT/IT boundary violations are a security risk in themselves, independent of the AI system's accuracy
 
 ## Related Use Cases
 
-- [Field Work Order Dispatch Agent](field-work-order-dispatch-agent.md) — related work-order and scheduling pattern
-- [Supplier Risk Monitoring Agent](supplier-risk-monitoring-agent.md) — related continuous-monitoring-and-flag pattern
+- [Field Work Order Dispatch Agent](field-work-order-dispatch-agent.md): related work-order and scheduling pattern
+- [Supplier Risk Monitoring Agent](supplier-risk-monitoring-agent.md); related continuous-monitoring-and-flag pattern
 
 ---
 

@@ -21,13 +21,13 @@ Function × domain, at a glance. **Core** = well-evidenced pattern, often with a
 | [Risk & Internal Audit](../02-functions/risk-internal-audit.md) | **Core** | Adaptable | Applies | Adaptable | **Core** | Applies | Adaptable | **Core** |
 | [Research & Development](../02-functions/research-development.md) | Limited | Adaptable | Limited | Applies | Limited | Limited | Limited | Applies |
 
-\* Medical inventory supply chain — a notable adjacent case within Healthcare, not detailed as a standalone use case.
+\* Medical inventory supply chain. A notable adjacent case within Healthcare, not detailed as a standalone use case.
 
-**Domains not yet gridded:** [Energy & Utilities](../03-domains/energy-utilities.md), [Education & Higher Education](../03-domains/education-higher-education.md), [Travel & Hospitality](../03-domains/travel-hospitality.md), [Industrial & Heavy Operations](../03-domains/industrial-heavy-operations.md), [Scientific Research & Life Sciences R&D](../03-domains/scientific-research.md), [Capital Markets & Investment Banking](../03-domains/capital-markets-investment-banking.md), and [Advertising & Media](../03-domains/advertising-media.md) each have their strongest opportunities documented as domain-exclusive use cases instead — see each domain file's "Domain-Exclusive Opportunities" section rather than this grid.
+**Domains not yet gridded:** [Energy & Utilities](../03-domains/energy-utilities.md), [Education & Higher Education](../03-domains/education-higher-education.md), [Travel & Hospitality](../03-domains/travel-hospitality.md), [Industrial & Heavy Operations](../03-domains/industrial-heavy-operations.md), [Scientific Research & Life Sciences R&D](../03-domains/scientific-research.md), [Capital Markets & Investment Banking](../03-domains/capital-markets-investment-banking.md), and [Advertising & Media](../03-domains/advertising-media.md) each have their strongest opportunities documented as domain-exclusive use cases instead, see each domain file's "Domain-Exclusive Opportunities" section rather than this grid.
 
 ## How to Read a Cell
 
-Every cell links back to its function file (row) and domain file (column), both of which link forward to any detailed [use case](../05-use-cases/benefits-eligibility-document-verification-agent.md) that exists for that intersection. "Applies" and "Limited" cells without a named use case are gaps in this catalog, not gaps in reality — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Every cell links back to its function file (row) and domain file (column), both of which link forward to any detailed [use case](../05-use-cases/benefits-eligibility-document-verification-agent.md) that exists for that intersection. "Applies" and "Limited" cells without a named use case are gaps in this catalog, not gaps in reality: see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Using the Grid
 
@@ -35,9 +35,9 @@ Every cell links back to its function file (row) and domain file (column), both 
 
 Cell labels communicate fit, not certainty. **Core** means a repeatable workflow, accessible source data, a plausible L1–L2 starting point, and a named use case. **Adaptable** means the pattern is credible but domain controls, terminology, or integrations materially change the design. **Limited** means the opportunity is indirect, highly context-dependent, or outside this catalog's safe starting posture.
 
-1. **Function-first scan** — read across a row to see where a function's pattern is strongest.
-2. **Domain-first scan** — read down a column to see which functions matter most in your industry.
-3. **Prioritize** — once you've identified candidate cells, use the [Prioritization Framework](prioritization-framework.md) to sequence them.
+1. **Function-first scan**; read across a row to see where a function's pattern is strongest.
+2. **Domain-first scan**. Read down a column to see which functions matter most in your industry.
+3. **Prioritize**, once you've identified candidate cells, use the [Prioritization Framework](prioritization-framework.md) to sequence them.
 
 ---
 

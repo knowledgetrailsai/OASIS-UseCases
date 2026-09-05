@@ -26,12 +26,12 @@ The agent classifies intent, urgency, term/campus, and required documents; retri
 
 - **Inputs read:** the student's inquiry (free text), approved knowledge base, and case-routing rules by service area.
 - **Reasoning steps:** classify intent, urgency, term/campus, and required documents → retrieve approved knowledge → create a case in the right queue → draft a response that states what is known without deciding eligibility.
-- **Tools/actions available:** read access to the approved knowledge base; write access limited to case creation and drafting a response — it never decides eligibility or disciplinary outcomes.
+- **Tools/actions available:** read access to the approved knowledge base; write access limited to case creation and drafting a response. It never decides eligibility or disciplinary outcomes.
 - **Output produced:** a routed case in the correct queue with a drafted, fact-stating response.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — classification and routing are one bounded task. A safeguarding/urgency detector could run as a lightweight, separate check ahead of the main routing agent if false negatives on urgency are a particular concern, but this is an optional hardening step, not a structural requirement.
+Not needed as a default, classification and routing are one bounded task. A safeguarding/urgency detector could run as a lightweight, separate check ahead of the main routing agent if false negatives on urgency are a particular concern, but this is an optional hardening step, not a structural requirement.
 
 ## Autonomy → Outcome Mapping
 

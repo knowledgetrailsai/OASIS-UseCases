@@ -2,14 +2,14 @@
 
 `Home › 01-foundations › Discovering Use Cases`
 
-Everything else in this repository assumes you already have a candidate — a named workflow to look up by function or domain. This page answers the question that comes *before* that: **how do you find the candidates in the first place?** This is the work that happens before you ever open [the grid](../04-grid/opportunity-grid.md), and it's also the substance of [OASIS](https://github.com/knowledgetrailsai/OASIS) Phase 1 — Engage & Align.
+Everything else in this repository assumes you already have a candidate. A named workflow to look up by function or domain. This page answers the question that comes *before* that: **how do you find the candidates in the first place?** This is the work that happens before you ever open [the grid](../04-grid/opportunity-grid.md), and it's also the substance of [OASIS](https://github.com/knowledgetrailsai/OASIS) Phase 1, Engage & Align.
 
 ## Two Directions of Discovery
 
 Discovery runs in two directions, and a good program does both rather than picking one:
 
-- **Bottom-up** — start with how work actually happens today (processes, tickets, workshops, direct observation) and surface repeatable, bounded patterns worth automating. Finds real pain, sized by real volume.
-- **Top-down** — start with what leadership is trying to achieve (cost reduction, revenue growth, risk posture, a strategic initiative) and work backward to the functions and domains most likely to move that needle. Finds strategic relevance, but can miss operational reality if it stops at the whiteboard.
+- **Bottom-up**: start with how work actually happens today (processes, tickets, workshops, direct observation) and surface repeatable, bounded patterns worth automating. Finds real pain, sized by real volume.
+- **Top-down**: start with what leadership is trying to achieve (cost reduction, revenue growth, risk posture, a strategic initiative) and work backward to the functions and domains most likely to move that needle. Finds strategic relevance, but can miss operational reality if it stops at the whiteboard.
 
 Bottom-up without top-down tends to produce a long list of locally-obvious automations with no shared priority. Top-down without bottom-up tends to produce ambitious mandates nobody can actually scope. Run both and reconcile them into one backlog.
 
@@ -29,25 +29,25 @@ Bottom-up without top-down tends to produce a long list of locally-obvious autom
 
 Since this is often the highest-leverage method and the easiest to run badly:
 
-- **Bring the right people.** The person who actually does the work, not just their manager — managers describe the process as designed, doers describe it as lived.
-- **Walk one real case end-to-end**, not an abstract description of the process. Ask "tell me about the last time this got complicated" before "tell me how this normally works" — the complications are where the exception paths in [Use-Case Anatomy](use-case-anatomy.md) come from.
+- **Bring the right people.** The person who actually does the work, not just their manager: managers describe the process as designed, doers describe it as lived.
+- **Walk one real case end-to-end**, not an abstract description of the process. Ask "tell me about the last time this got complicated" before "tell me how this normally works"; the complications are where the exception paths in [Use-Case Anatomy](use-case-anatomy.md) come from.
 - **Capture volume and frequency**, not just pain intensity. A once-a-quarter headache and a daily annoyance need different treatment even if the room is equally vocal about both.
 - **Ask what they'd never want automated.** This surfaces judgment-heavy steps early, so the eventual use case's human-owner and approval points aren't an afterthought.
-- **Write it up within a day**, while the specifics are still fresh, into the same shape [Use-Case Anatomy](use-case-anatomy.md) asks for — trigger, systems touched, output, exception paths.
+- **Write it up within a day**, while the specifics are still fresh, into the same shape [Use-Case Anatomy](use-case-anatomy.md) asks for. Trigger, systems touched, output, exception paths.
 
 ## From Discovery to This Repository
 
 Once a method above has produced a real candidate:
 
-1. Check whether it already resembles an entry in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) — discovery often confirms a known pattern rather than finding something novel, which is fine and faster to scope.
+1. Check whether it already resembles an entry in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md), discovery often confirms a known pattern rather than finding something novel, which is fine and faster to scope.
 2. If it's genuinely new, use [Use-Case Anatomy](use-case-anatomy.md) to turn the discovery notes into a bounded workflow description.
-3. Tag it with a [Capability](capabilities-and-outcomes.md) and [Outcome Category](capabilities-and-outcomes.md#business-outcome-categories) — this is also where you reconcile a bottom-up finding against a top-down priority: does this candidate's outcome category match what leadership said mattered?
+3. Tag it with a [Capability](capabilities-and-outcomes.md) and [Outcome Category](capabilities-and-outcomes.md#business-outcome-categories): this is also where you reconcile a bottom-up finding against a top-down priority: does this candidate's outcome category match what leadership said mattered?
 4. Run it through the [Prioritization Framework](../04-grid/prioritization-framework.md)'s screening score.
-5. Assemble the Discovery Packet and move it into [OASIS](https://github.com/knowledgetrailsai/OASIS) Phase 1 — Engage & Align, where the organization's own stakeholders take over from this repository's generic guidance.
+5. Assemble the Discovery Packet and move it into [OASIS](https://github.com/knowledgetrailsai/OASIS) Phase 1; Engage & Align, where the organization's own stakeholders take over from this repository's generic guidance.
 
 ## OASIS Alignment
 
-This page and [Use-Case Anatomy](use-case-anatomy.md) together are the pre-work for **OASIS Phase 1 (Engage & Align)** — they produce the raw material (a scored, documented candidate) that Phase 1 formalizes with named sponsors, committed resourcing, and a chartered scope. This repository doesn't replace Phase 1's stakeholder alignment work; it makes sure you arrive at it with evidence rather than an opinion.
+This page and [Use-Case Anatomy](use-case-anatomy.md) together are the pre-work for **OASIS Phase 1 (Engage & Align)**. They produce the raw material (a scored, documented candidate) that Phase 1 formalizes with named sponsors, committed resourcing, and a chartered scope. This repository doesn't replace Phase 1's stakeholder alignment work; it makes sure you arrive at it with evidence rather than an opinion.
 
 ---
 

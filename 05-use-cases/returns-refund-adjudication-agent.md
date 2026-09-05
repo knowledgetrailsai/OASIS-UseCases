@@ -7,11 +7,11 @@
 
 ## Problem / Trigger
 
-Return and refund requests require checking purchase history, return-window and condition policy, and fraud/abuse signals (serial returners, mismatched items) — high volume, mostly routine, but costly when policy is applied inconsistently.
+Return and refund requests require checking purchase history, return-window and condition policy, and fraud/abuse signals (serial returners, mismatched items). High volume, mostly routine, but costly when policy is applied inconsistently.
 
 ## Agentic Automation Opportunity
 
-The agent verifies the purchase and return eligibility against policy, checks the customer's return history for abuse patterns, processes the refund or exchange for compliant, low-risk requests, and routes policy exceptions or flagged abuse patterns to a human for a decision — rather than auto-approving or auto-denying them.
+The agent verifies the purchase and return eligibility against policy, checks the customer's return history for abuse patterns, processes the refund or exchange for compliant, low-risk requests, and routes policy exceptions or flagged abuse patterns to a human for a decision, rather than auto-approving or auto-denying them.
 
 ## Boundary, Maturity & Value
 
@@ -26,7 +26,7 @@ Measure refund accuracy against policy, abuse-pattern detection precision/recall
 
 ## Related Use Cases
 
-- [Expense Audit Agent](expense-audit-agent.md) — related policy-based approve/flag pattern
+- [Expense Audit Agent](expense-audit-agent.md): related policy-based approve/flag pattern
 - [Churn Prevention Agent](churn-prevention-agent.md)
 
 ---

@@ -15,11 +15,11 @@ New-hire onboarding involves coordinating multiple systems (IT provisioning, ben
 
 ## Agentic Automation Opportunity
 
-Once a hire is confirmed, an agent orchestrates the onboarding checklist across systems — submitting IT provisioning requests, sending benefits enrollment instructions and deadlines, confirming equipment orders, and tracking completion — flagging any step that stalls past its expected timeframe to the HR coordinator.
+Once a hire is confirmed, an agent orchestrates the onboarding checklist across systems. Submitting IT provisioning requests, sending benefits enrollment instructions and deadlines, confirming equipment orders, and tracking completion, flagging any step that stalls past its expected timeframe to the HR coordinator.
 
 ## Benefits
 
-- **For the HR coordinator:** far less manual chasing across IT, benefits, payroll, and facilities — the coordinator's time goes to the exceptions and the new hire's actual first-day experience.
+- **For the HR coordinator:** far less manual chasing across IT, benefits, payroll, and facilities: the coordinator's time goes to the exceptions and the new hire's actual first-day experience.
 - **For the business:** a new hire fully provisioned by their start date, avoiding the productivity loss and poor first impression of day-one access gaps.
 - **For the new hire:** a smoother, more consistent onboarding experience regardless of which team or manager they're joining.
 
@@ -32,7 +32,7 @@ Once a hire is confirmed, an agent orchestrates the onboarding checklist across 
 
 ## Multi-Agent Design (where relevant)
 
-Worth considering across large, multi-system onboarding stacks: a **per-system submission agent** for each integrated system (IT, benefits, payroll, facilities) handles that system's specific API/format quirks, while an **orchestrator agent** tracks overall checklist completion and raises the stall alert — rather than one agent needing deep integration knowledge of every HR-adjacent system at once.
+Worth considering across large, multi-system onboarding stacks: a **per-system submission agent** for each integrated system (IT, benefits, payroll, facilities) handles that system's specific API/format quirks, while an **orchestrator agent** tracks overall checklist completion and raises the stall alert; rather than one agent needing deep integration knowledge of every HR-adjacent system at once.
 
 ## Autonomy → Outcome Mapping
 
@@ -41,9 +41,9 @@ Worth considering across large, multi-system onboarding stacks: a **per-system s
 | L2 (automate, reviewed) | Orchestrates and tracks the full checklist across systems | HR coordinator handles any exception or missing system integration | Consistent day-one provisioning for standard roles; coordinator time freed from manual chasing |
 | L3 (automate, exception-routed) | Handles the full standard onboarding workflow end-to-end for roles with no special requirements | HR coordinator handles only non-standard cases | Full standard-role coverage without proportional coordinator time, non-standard roles still fully human-handled |
 
-- **Realistic starting level:** L2 — agent orchestrates and tracks, human handles any exception or missing system integration
-- **Potential ceiling:** L3 — agent handles the full standard onboarding workflow end-to-end for roles with no special requirements, escalating only non-standard cases
-- **Why this range:** This is workflow orchestration against well-defined steps, not judgment-heavy decision-making — a good fit for higher automation than most HR use cases.
+- **Realistic starting level:** L2. Agent orchestrates and tracks, human handles any exception or missing system integration
+- **Potential ceiling:** L3, agent handles the full standard onboarding workflow end-to-end for roles with no special requirements, escalating only non-standard cases
+- **Why this range:** This is workflow orchestration against well-defined steps, not judgment-heavy decision-making: a good fit for higher automation than most HR use cases.
 
 ## Value Signal
 
@@ -52,14 +52,14 @@ Worth considering across large, multi-system onboarding stacks: a **per-system s
 
 ## Key Risks & Guardrails
 
-- Personal and sensitive employee data handled across multiple systems — see [HR & People risks](../02-functions/hr-people.md#key-cross-cutting-risks)
+- Personal and sensitive employee data handled across multiple systems; see [HR & People risks](../02-functions/hr-people.md#key-cross-cutting-risks)
 - Credentialing/background-check requirements in regulated domains must gate system access appropriately
 - System integration failures should fail loudly to a human, not silently drop a step
 
 ## Related Use Cases
 
 - [Candidate Screening & Scheduling Agent](candidate-screening-agent.md)
-- [IT Helpdesk Tier-1 Agent](it-helpdesk-tier1-agent.md) — shares the IT provisioning touchpoint
+- [IT Helpdesk Tier-1 Agent](it-helpdesk-tier1-agent.md). Shares the IT provisioning touchpoint
 
 ---
 

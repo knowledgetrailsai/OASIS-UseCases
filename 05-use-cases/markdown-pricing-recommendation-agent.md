@@ -7,9 +7,9 @@
 
 ## Who This Is For
 
-- **In plain terms:** deciding when and how much to mark down slow-moving inventory, or how deep a promotion should run, means weighing sell-through speed against margin loss across thousands of SKUs — more than a merchandiser can systematically evaluate by hand. This agent recommends markdown timing and depth per SKU with the reasoning shown, and the merchandiser approves.
-- **For business readers:** markdown decisions made too late waste margin on clearance fire-sales, and decisions made too early leave money on the table — getting the timing and depth right, consistently, across a full SKU range is where the value sits, not in a single big pricing call.
-- **For technical readers:** this means integration with the POS/sales data system, current inventory position, and a documented markdown policy (margin floors, timing rules by category) — producing a ranked recommendation set for merchandiser approval, never an autonomous price change.
+- **In plain terms:** deciding when and how much to mark down slow-moving inventory, or how deep a promotion should run, means weighing sell-through speed against margin loss across thousands of SKUs. More than a merchandiser can systematically evaluate by hand. This agent recommends markdown timing and depth per SKU with the reasoning shown, and the merchandiser approves.
+- **For business readers:** markdown decisions made too late waste margin on clearance fire-sales, and decisions made too early leave money on the table, getting the timing and depth right, consistently, across a full SKU range is where the value sits, not in a single big pricing call.
+- **For technical readers:** this means integration with the POS/sales data system, current inventory position, and a documented markdown policy (margin floors, timing rules by category): producing a ranked recommendation set for merchandiser approval, never an autonomous price change.
 
 ## Problem / Trigger
 
@@ -17,7 +17,7 @@ Markdown timing and depth decisions require weighing sell-through velocity, inve
 
 ## Agentic Automation Opportunity
 
-The agent analyzes sell-through velocity and inventory age per SKU against the documented markdown policy, recommends specific markdown timing and depth with the supporting rationale, and queues recommendations for merchandiser approval — never changing a price autonomously.
+The agent analyzes sell-through velocity and inventory age per SKU against the documented markdown policy, recommends specific markdown timing and depth with the supporting rationale, and queues recommendations for merchandiser approval; never changing a price autonomously.
 
 ## Boundary, Maturity & Value
 
@@ -27,7 +27,7 @@ The agent analyzes sell-through velocity and inventory age per SKU against the d
 - **Exceptions:** New or novel SKUs without sufficient sales history, and any recommendation that would breach the documented margin floor, escalate to the merchandiser.
 
 _Indicative scale:_
-`L1 (assist) ●○ — L2 (automate, reviewed) — L3 (automate, exception-routed) — L4 (autonomous, monitored)`
+`L1 (assist) ●○. L2 (automate, reviewed), L3 (automate, exception-routed): L4 (autonomous, monitored)`
 
 ## KPIs Influenced
 
@@ -36,14 +36,14 @@ _Indicative scale:_
 
 ## Key Risks & Guardrails
 
-- A pricing recommendation is still a revenue-impacting decision at scale — margin-floor breaches must be a hard constraint, not a soft preference
-- Sell-through models trained on historical patterns can misfire on genuinely novel products or unusual demand shocks — flag low-confidence recommendations rather than presenting them with false certainty
+- A pricing recommendation is still a revenue-impacting decision at scale; margin-floor breaches must be a hard constraint, not a soft preference
+- Sell-through models trained on historical patterns can misfire on genuinely novel products or unusual demand shocks. Flag low-confidence recommendations rather than presenting them with false certainty
 - Autonomous price execution (even bounded) requires strong monitoring given the direct revenue exposure
 
 ## Related Use Cases
 
-- [Demand Forecasting & Replenishment Agent](demand-forecasting-replenishment-agent.md) — related inventory-and-demand pattern
-- [Returns & Refund Adjudication Agent](returns-refund-adjudication-agent.md) — related retail policy-application pattern
+- [Demand Forecasting & Replenishment Agent](demand-forecasting-replenishment-agent.md), related inventory-and-demand pattern
+- [Returns & Refund Adjudication Agent](returns-refund-adjudication-agent.md): related retail policy-application pattern
 
 ---
 

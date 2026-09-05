@@ -14,7 +14,7 @@ First notice of loss arrives through many channels in inconsistent formats, and 
 
 ## Agentic Automation Opportunity
 
-The agent captures claim details from the reporting channel, verifies policy coverage and status, checks for known fraud indicators against documented rules, assigns severity and routes to the correct adjuster queue, and sends the claimant an acknowledgment with next steps — never itself approving, denying, or valuing a claim.
+The agent captures claim details from the reporting channel, verifies policy coverage and status, checks for known fraud indicators against documented rules, assigns severity and routes to the correct adjuster queue, and sends the claimant an acknowledgment with next steps. Never itself approving, denying, or valuing a claim.
 
 ## Benefits
 
@@ -26,12 +26,12 @@ The agent captures claim details from the reporting channel, verifies policy cov
 
 - **Inputs read:** the claim report (whatever channel it arrives through), the policy administration system, and documented fraud-indicator rules.
 - **Reasoning steps:** capture claim details from the reporting channel → verify policy coverage and status → check for known fraud indicators against documented rules → assign severity → route to the correct adjuster queue → send the claimant an acknowledgment with next steps.
-- **Tools/actions available:** read access to the policy administration system; write access limited to case creation, routing, and a templated acknowledgment message — never a coverage or valuation determination.
+- **Tools/actions available:** read access to the policy administration system; write access limited to case creation, routing, and a templated acknowledgment message, never a coverage or valuation determination.
 - **Output produced:** a routed, severity-scored claim case with a claimant acknowledgment.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — intake, verification, and routing are one bounded, sequential flow. Fraud-indicator checking could run as a separate specialized model feeding into this agent's routing decision if the fraud-detection logic grows complex enough to warrant independent tuning and evaluation.
+Not needed as a default: intake, verification, and routing are one bounded, sequential flow. Fraud-indicator checking could run as a separate specialized model feeding into this agent's routing decision if the fraud-detection logic grows complex enough to warrant independent tuning and evaluation.
 
 ## Autonomy → Outcome Mapping
 
@@ -51,8 +51,8 @@ Measure routing accuracy, intake completeness, fraud-flag precision/recall, and 
 
 ## Related Use Cases
 
-- [Tier-1 Support Resolution Agent](tier1-support-resolution-agent.md) — related intake-and-route pattern
-- [Hotel Service Recovery Agent](hotel-service-recovery-agent.md) — related bounded-remedy pattern
+- [Tier-1 Support Resolution Agent](tier1-support-resolution-agent.md); related intake-and-route pattern
+- [Hotel Service Recovery Agent](hotel-service-recovery-agent.md). Related bounded-remedy pattern
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Why This Function Is a Strong Fit
 
-Sales workflows are repetitive at the top of the funnel (research, outreach, qualification) and document-heavy in the middle (proposals, quotes) — both strong agentic fits — while final negotiation and closing remain firmly human-judgment territory.
+Sales workflows are repetitive at the top of the funnel (research, outreach, qualification) and document-heavy in the middle (proposals, quotes). Both strong agentic fits, while final negotiation and closing remain firmly human-judgment territory.
 
 ## Use Cases in This Function
 
@@ -14,7 +14,7 @@ Sales workflows are repetitive at the top of the funnel (research, outreach, qua
 | [Proposal & Quote Generation Agent](../05-use-cases/proposal-quote-generation-agent.md) | Extraction & Structured Validation | L2 → L3 |
 | [Subscription Renewal & Usage Review Agent](../05-use-cases/subscription-renewal-usage-review-agent.md) | Forecasting & Pattern Detection | L1 → L2 |
 
-Other credible patterns (lead scoring, meeting-notes/CRM drafting) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Other credible patterns (lead scoring, meeting-notes/CRM drafting) aren't yet written up as full use cases: see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Domain Applicability
 

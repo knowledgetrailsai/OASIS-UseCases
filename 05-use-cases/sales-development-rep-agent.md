@@ -27,12 +27,12 @@ An agent researches a target account and contact (company news, role, public sig
 
 - **Inputs read:** the target account and contact record, and publicly available signals (company news, role, public activity).
 - **Reasoning steps:** research the target account and contact → identify genuinely relevant, appropriately-sourced context → draft a personalized outreach message → queue it for human review before sending.
-- **Tools/actions available:** read access to public data sources and the CRM; draft-only output for the initial message — no autonomous send action until send-strategy approval is established, after which follow-up sequencing and CRM logging can run automatically.
+- **Tools/actions available:** read access to public data sources and the CRM; draft-only output for the initial message. No autonomous send action until send-strategy approval is established, after which follow-up sequencing and CRM logging can run automatically.
 - **Output produced:** a personalized outreach draft with sourced context, queued for review.
 
 ## Multi-Agent Design (where relevant)
 
-Worth considering at high outreach volume: a **research agent** gathers and verifies account/contact signals, feeding a separate **drafting agent** that writes the outreach message — keeping the fact-gathering step (where source verification matters most) decoupled from stylistic drafting, so each can be evaluated against its own quality bar.
+Worth considering at high outreach volume: a **research agent** gathers and verifies account/contact signals, feeding a separate **drafting agent** that writes the outreach message, keeping the fact-gathering step (where source verification matters most) decoupled from stylistic drafting, so each can be evaluated against its own quality bar.
 
 ## Autonomy → Outcome Mapping
 
@@ -41,8 +41,8 @@ Worth considering at high outreach volume: a **research agent** gathers and veri
 | L1 (assist) | Drafts every outreach message | Human reviews and sends every message | Faster research-and-draft cycle; send decision and quality control stay fully human |
 | L2 (automate, reviewed) | Sends pre-approved sequence templates autonomously once personalization quality is proven | Human reviews replies, not every outbound message | More outreach volume per SDR without a proportional increase in review time, once quality is earned |
 
-- **Realistic starting level:** L1 — agent drafts, human reviews and sends every message
-- **Potential ceiling:** L2 — agent sends pre-approved sequence templates autonomously once personalization quality is proven, human reviews replies
+- **Realistic starting level:** L1: agent drafts, human reviews and sends every message
+- **Potential ceiling:** L2; agent sends pre-approved sequence templates autonomously once personalization quality is proven, human reviews replies
 - **Why this range:** Outreach is externally visible and reputation-sensitive; earn autonomy only after a sustained quality track record.
 
 ## Value Signal
@@ -52,9 +52,9 @@ Worth considering at high outreach volume: a **research agent** gathers and veri
 
 ## Key Risks & Guardrails
 
-- Personalization drawing on data the prospect didn't knowingly share — see [Sales risks](../02-functions/sales.md#key-cross-cutting-risks)
+- Personalization drawing on data the prospect didn't knowingly share. See [Sales risks](../02-functions/sales.md#key-cross-cutting-risks)
 - Generic or formulaic messages at scale damaging brand perception
-- Regulatory suitability constraints apply in financial services/insurance contexts — see those [domain files](../03-domains/financial-services.md)
+- Regulatory suitability constraints apply in financial services/insurance contexts, see those [domain files](../03-domains/financial-services.md)
 
 ## Related Use Cases
 

@@ -4,7 +4,7 @@
 
 ## Why This Function Is a Strong Fit
 
-High volume, well-documented resolution paths, and a clear success signal (resolved without escalation) make support one of the most mature and widely deployed agentic AI functions today — see the fully worked [oasis-fulcrum case study](https://github.com/knowledgetrailsai/oasis-fulcrum/blob/main/10-case-studies/customer-support-agent.md) built on this exact pattern.
+High volume, well-documented resolution paths, and a clear success signal (resolved without escalation) make support one of the most mature and widely deployed agentic AI functions today. See the fully worked [oasis-fulcrum case study](https://github.com/knowledgetrailsai/oasis-fulcrum/blob/main/10-case-studies/customer-support-agent.md) built on this exact pattern.
 
 ## Use Cases in This Function
 
@@ -15,7 +15,7 @@ High volume, well-documented resolution paths, and a clear success signal (resol
 | [Student Services Case Routing Agent](../05-use-cases/student-services-case-routing-agent.md) | Classification & Routing | L2 → L3 |
 | [Constituent Service Request Routing Agent](../05-use-cases/constituent-service-request-agent.md) | Classification & Routing | L2 → L3 |
 
-Other credible patterns in this function (sentiment monitoring, post-interaction summarization, complaint triage) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md) to add one.
+Other credible patterns in this function (sentiment monitoring, post-interaction summarization, complaint triage) aren't yet written up as full use cases, see [CONTRIBUTING.md](../CONTRIBUTING.md) to add one.
 
 ## Domain Applicability
 

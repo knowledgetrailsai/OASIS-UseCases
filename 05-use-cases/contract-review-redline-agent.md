@@ -15,7 +15,7 @@ Reviewing incoming contracts against a legal playbook (standard positions, accep
 
 ## Agentic Automation Opportunity
 
-An agent reviews an incoming contract against the documented playbook, identifies clauses that deviate from standard positions, drafts suggested redlines for in-policy deviations, and flags out-of-policy or high-risk clauses for direct attorney attention — triaging the legal team's time toward what actually needs judgment.
+An agent reviews an incoming contract against the documented playbook, identifies clauses that deviate from standard positions, drafts suggested redlines for in-policy deviations, and flags out-of-policy or high-risk clauses for direct attorney attention. Triaging the legal team's time toward what actually needs judgment.
 
 ## Benefits
 
@@ -27,12 +27,12 @@ An agent reviews an incoming contract against the documented playbook, identifie
 
 - **Inputs read:** the incoming contract, the documented legal playbook (standard positions, acceptable ranges, red-flag clauses).
 - **Reasoning steps:** parse the contract into clauses → compare each clause against the documented playbook → draft suggested redlines for in-policy deviations → flag out-of-policy or high-risk clauses for direct attorney attention rather than drafting a redline for them.
-- **Tools/actions available:** read access to the contract and the playbook; draft-only output — no send/countersign/execute action under any configuration.
+- **Tools/actions available:** read access to the contract and the playbook; draft-only output, no send/countersign/execute action under any configuration.
 - **Output produced:** a redlined draft for in-policy deviations, plus a flagged list of out-of-policy or high-risk clauses for attorney review.
 
 ## Multi-Agent Design (where relevant)
 
-Worth considering for high contract volume across many agreement types: a **triage agent** classifies incoming contracts by type and complexity (NDA vs. complex commercial agreement), routing standard-template agreements to a **fast-track redline agent** and routing everything else to a **full-review redline agent** with a more conservative flagging threshold — rather than one agent applying the same depth of review to every contract regardless of its actual complexity.
+Worth considering for high contract volume across many agreement types: a **triage agent** classifies incoming contracts by type and complexity (NDA vs. complex commercial agreement), routing standard-template agreements to a **fast-track redline agent** and routing everything else to a **full-review redline agent** with a more conservative flagging threshold: rather than one agent applying the same depth of review to every contract regardless of its actual complexity.
 
 ## Autonomy → Outcome Mapping
 
@@ -43,9 +43,9 @@ Worth considering for high contract volume across many agreement types: a **tria
 | L3 (automate, exception-routed) | Not pursued as a permanent posture | N/A | Legal judgment on substantive terms should remain human-owned regardless of maturity |
 | L4 (autonomous, monitored) | Not pursued | N/A | Same as above |
 
-- **Realistic starting level:** L1 — agent drafts redline suggestions and flags, attorney reviews and decides on every clause
-- **Potential ceiling:** L2 — agent auto-approves fully standard agreements (e.g., a mutual NDA matching the standard template exactly) with attorney spot-checking, but full contract negotiation stays human-led
-- **Why this range:** Legal judgment on substantive terms should remain human-owned; the automation value is in triage and drafting speed, not decision-making — see [Legal & Compliance principles](../02-functions/legal-compliance.md).
+- **Realistic starting level:** L1; agent drafts redline suggestions and flags, attorney reviews and decides on every clause
+- **Potential ceiling:** L2. Agent auto-approves fully standard agreements (e.g., a mutual NDA matching the standard template exactly) with attorney spot-checking, but full contract negotiation stays human-led
+- **Why this range:** Legal judgment on substantive terms should remain human-owned; the automation value is in triage and drafting speed, not decision-making, see [Legal & Compliance principles](../02-functions/legal-compliance.md).
 
 ## Value Signal
 
@@ -54,13 +54,13 @@ Worth considering for high contract volume across many agreement types: a **tria
 
 ## Key Risks & Guardrails
 
-- Missed or misread clauses in high-value or high-risk contracts — evaluation/verification layer is not optional
-- **This function should generally stay at L1–L2 as a permanent posture, not just a starting point** — see [Legal & Compliance risks](../02-functions/legal-compliance.md#key-cross-cutting-risks)
-- Playbook must be kept current — a stale playbook produces confidently wrong redline suggestions
+- Missed or misread clauses in high-value or high-risk contracts: evaluation/verification layer is not optional
+- **This function should generally stay at L1–L2 as a permanent posture, not just a starting point**: see [Legal & Compliance risks](../02-functions/legal-compliance.md#key-cross-cutting-risks)
+- Playbook must be kept current; a stale playbook produces confidently wrong redline suggestions
 
 ## Related Use Cases
 
-- [Purchase Requisition & Approval Agent](purchasing-requisition-approval-agent.md) — related document-review pattern
+- [Purchase Requisition & Approval Agent](purchasing-requisition-approval-agent.md). Related document-review pattern
 
 ---
 

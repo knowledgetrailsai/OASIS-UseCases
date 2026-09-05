@@ -14,7 +14,7 @@ Constituent requests (permits, benefits status, non-emergency service issues, re
 
 ## Agentic Automation Opportunity
 
-The agent classifies the request type and urgency, retrieves the constituent's case status from the relevant system, answers informational questions from approved public guidance, and creates or routes a case to the correct department — never itself approving a benefit, permit, or exception to policy.
+The agent classifies the request type and urgency, retrieves the constituent's case status from the relevant system, answers informational questions from approved public guidance, and creates or routes a case to the correct department. Never itself approving a benefit, permit, or exception to policy.
 
 ## Benefits
 
@@ -26,12 +26,12 @@ The agent classifies the request type and urgency, retrieves the constituent's c
 
 - **Inputs read:** the constituent's request (any channel), the constituent's case status where relevant, and approved public guidance documents.
 - **Reasoning steps:** classify the request type and urgency → retrieve the constituent's case status from the relevant system → answer informational questions from approved public guidance → create or route a case to the correct department.
-- **Tools/actions available:** read access to case-status systems and approved guidance; write access limited to case creation/routing and informational responses — never a benefit, permit, or policy-exception decision.
+- **Tools/actions available:** read access to case-status systems and approved guidance; write access limited to case creation/routing and informational responses, never a benefit, permit, or policy-exception decision.
 - **Output produced:** a routed case and, where applicable, a grounded informational answer.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — classification, informational lookup, and routing form one bounded, sequential flow appropriate for a single agent given this domain's conservative automation posture.
+Not needed as a default: classification, informational lookup, and routing form one bounded, sequential flow appropriate for a single agent given this domain's conservative automation posture.
 
 ## Autonomy → Outcome Mapping
 
@@ -51,7 +51,7 @@ Measure routing accuracy, response groundedness against approved guidance, misse
 
 ## Related Use Cases
 
-- [Student Services Case Routing Agent](student-services-case-routing-agent.md) — closely related pattern
+- [Student Services Case Routing Agent](student-services-case-routing-agent.md); closely related pattern
 - [Tier-1 Support Resolution Agent](tier1-support-resolution-agent.md)
 
 ---

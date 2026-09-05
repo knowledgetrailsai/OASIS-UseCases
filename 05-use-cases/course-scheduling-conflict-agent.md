@@ -26,12 +26,12 @@ The agent detects hard and soft conflicts, explains affected constraints, propos
 
 - **Inputs read:** the current course catalog, room inventory, instructor availability and constraints, cohort enrollment data, and accessibility/prerequisite requirements.
 - **Reasoning steps:** detect hard conflicts (double-booked room, instructor conflict) and soft conflicts (suboptimal but technically feasible) → explain which constraints are affected → propose alternate sections or rooms → prepare a change set for registrar approval.
-- **Tools/actions available:** read access to the scheduling system and constraint data; write access limited to a proposed change set — it never silently changes a published timetable.
+- **Tools/actions available:** read access to the scheduling system and constraint data; write access limited to a proposed change set. It never silently changes a published timetable.
 - **Output produced:** a conflict report with explained trade-offs and a proposed, registrar-approvable change set.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — conflict detection and proposal generation are one coherent constraint-satisfaction task better handled by a single agent with the full constraint picture than split across agents that would need to negotiate with each other over the same room/instructor pool.
+Not needed as a default, conflict detection and proposal generation are one coherent constraint-satisfaction task better handled by a single agent with the full constraint picture than split across agents that would need to negotiate with each other over the same room/instructor pool.
 
 ## Autonomy → Outcome Mapping
 

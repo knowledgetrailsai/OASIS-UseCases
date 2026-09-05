@@ -7,9 +7,9 @@
 
 ## Who This Is For
 
-- **In plain terms:** applying for a public benefit usually means submitting a stack of documents to prove you qualify — income, residency, household composition. A caseworker checks each document against the program's rules. This agent does the first-pass check and tells the caseworker exactly what's complete, what's missing, and what looks inconsistent — the caseworker still decides eligibility.
+- **In plain terms:** applying for a public benefit usually means submitting a stack of documents to prove you qualify. Income, residency, household composition. A caseworker checks each document against the program's rules. This agent does the first-pass check and tells the caseworker exactly what's complete, what's missing, and what looks inconsistent, the caseworker still decides eligibility.
 - **For business readers:** slow document review is one of the biggest drivers of benefit-application backlogs, and inconsistent review is a fairness risk in itself. Consistent, fast first-pass checking gets applicants a faster answer and gives caseworkers more time for the judgment calls that actually need them.
-- **For technical readers:** this means integration with the benefits case management system and the documented eligibility-verification checklist per program, checking submitted documents for completeness and internal consistency against that checklist — never making the eligibility determination itself.
+- **For technical readers:** this means integration with the benefits case management system and the documented eligibility-verification checklist per program, checking submitted documents for completeness and internal consistency against that checklist: never making the eligibility determination itself.
 
 ## Problem / Trigger
 
@@ -17,7 +17,7 @@ Verifying benefit-eligibility documentation against program rules is a high-volu
 
 ## Agentic Automation Opportunity
 
-The agent checks submitted documentation against the program's documented eligibility-verification checklist, flags missing or inconsistent items with specific detail, and prepares a structured summary for the caseworker's determination — never itself approving, denying, or determining eligibility.
+The agent checks submitted documentation against the program's documented eligibility-verification checklist, flags missing or inconsistent items with specific detail, and prepares a structured summary for the caseworker's determination; never itself approving, denying, or determining eligibility.
 
 ## Boundary, Maturity & Value
 
@@ -27,7 +27,7 @@ The agent checks submitted documentation against the program's documented eligib
 - **Exceptions:** Any inconsistency suggesting fraud, an applicant's inability to provide standard documentation (requiring an alternative verification pathway), and safeguarding concerns escalate to a caseworker immediately.
 
 _Indicative scale:_
-`L1 (assist) — L2 (automate, reviewed) ● — L3 (automate, exception-routed) ○ — L4 (autonomous, monitored)`
+`L1 (assist). L2 (automate, reviewed) ●, L3 (automate, exception-routed) ○: L4 (autonomous, monitored)`
 
 ## KPIs Influenced
 
@@ -42,8 +42,8 @@ _Indicative scale:_
 
 ## Related Use Cases
 
-- [Constituent Service Request Routing Agent](constituent-service-request-agent.md) — related citizen-facing intake pattern
-- [Prior Authorization Request Agent](prior-authorization-request-agent.md) — related documented-criteria verification pattern, different domain
+- [Constituent Service Request Routing Agent](constituent-service-request-agent.md); related citizen-facing intake pattern
+- [Prior Authorization Request Agent](prior-authorization-request-agent.md). Related documented-criteria verification pattern, different domain
 
 ---
 

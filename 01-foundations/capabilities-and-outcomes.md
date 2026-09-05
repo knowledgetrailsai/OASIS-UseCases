@@ -2,7 +2,7 @@
 
 `Home › 01-foundations › Capabilities & Outcomes`
 
-Function and domain answer "whose problem is this" and "in which industry." **Capability** answers a third question: "what is the agent actually doing, mechanically, regardless of function or domain?" This is the dimension that makes cross-domain reuse visible — a Trade Surveillance Agent (Capital Markets) and a Supplier Risk Monitoring Agent (Manufacturing) look unrelated by function and domain, but they're the same capability: **Continuous Monitoring & Flagging**.
+Function and domain answer "whose problem is this" and "in which industry." **Capability** answers a third question: "what is the agent actually doing, mechanically, regardless of function or domain?" This is the dimension that makes cross-domain reuse visible. A Trade Surveillance Agent (Capital Markets) and a Supplier Risk Monitoring Agent (Manufacturing) look unrelated by function and domain, but they're the same capability: **Continuous Monitoring & Flagging**.
 
 This repository's breakdown is four-dimensional, not three:
 
@@ -10,7 +10,7 @@ This repository's breakdown is four-dimensional, not three:
 DOMAIN (industry context) × FUNCTION (business owner) × CAPABILITY (mechanical pattern) → USE CASE → OUTCOME
 ```
 
-A use case is where all three meet a real workflow. There is no separate "pattern" layer above the use case — **a pattern that isn't attached to a concrete use case is just a capability description, not a catalog entry.** Where a function file used to list a pattern as "not yet detailed," that pattern should either become a real use case or not be listed as a row at all — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+A use case is where all three meet a real workflow. There is no separate "pattern" layer above the use case, **a pattern that isn't attached to a concrete use case is just a capability description, not a catalog entry.** Where a function file used to list a pattern as "not yet detailed," that pattern should either become a real use case or not be listed as a row at all: see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## The Capability Taxonomy
 
@@ -27,11 +27,11 @@ Every use case in [05-use-cases](../05-use-cases/benefits-eligibility-document-v
 | **Conversational Resolution** | Resolves an end-to-end request through interactive dialogue with the requester | [IT Helpdesk Tier-1](../05-use-cases/it-helpdesk-tier1-agent.md), [Constituent Service Request Routing](../05-use-cases/constituent-service-request-agent.md) |
 | **Visual Perception & Inspection** | Detects a condition, defect, or hazard from image/video data | [Visual Safety & Asset Inspection](../05-use-cases/visual-safety-asset-inspection-agent.md) |
 
-A use case can have a secondary capability (e.g., Trade Surveillance is primarily Continuous Monitoring & Flagging, secondarily Synthesis & Drafting for the case file itself) — name the primary one first.
+A use case can have a secondary capability (e.g., Trade Surveillance is primarily Continuous Monitoring & Flagging, secondarily Synthesis & Drafting for the case file itself); name the primary one first.
 
 ## The Outcome Taxonomy
 
-Every use case names which outcome categories it plausibly targets — this is the same [Value Signal](principles.md#value-signal-not-a-value-case) discipline, organized so it's comparable across the catalog:
+Every use case names which outcome categories it plausibly targets. This is the same [Value Signal](principles.md#value-signal-not-a-value-case) discipline, organized so it's comparable across the catalog:
 
 | Outcome category | What "success" looks like | Typical proof point |
 |---|---|---|
@@ -41,11 +41,11 @@ Every use case names which outcome categories it plausibly targets — this is t
 | **Risk Reduced** | A negative event became less likely or was caught earlier | Compliance gap caught pre-launch, safety hazard flagged early |
 | **Coverage / Consistency Improved** | The same standard applied to more of the population, more uniformly | Sampled review → exhaustive review, consistent policy application |
 
-Most use cases target 2–3 of these; naming all of them dilutes the signal — see [Principles](principles.md).
+Most use cases target 2–3 of these; naming all of them dilutes the signal, see [Principles](principles.md).
 
 ## Business Outcome Categories
 
-The Outcome Taxonomy above is precise but not how most business stakeholders talk. When you're reconciling a discovery finding against an executive priority (see [Discovering Use Cases](discovering-use-cases.md)), it's more natural to classify a use case under one of these business-facing categories — each maps onto one or more of the technical outcome categories above:
+The Outcome Taxonomy above is precise but not how most business stakeholders talk. When you're reconciling a discovery finding against an executive priority (see [Discovering Use Cases](discovering-use-cases.md)), it's more natural to classify a use case under one of these business-facing categories: each maps onto one or more of the technical outcome categories above:
 
 | Business category | What it means to a stakeholder | Maps to (Outcome Taxonomy) | Example use cases |
 |---|---|---|---|
@@ -57,24 +57,24 @@ The Outcome Taxonomy above is precise but not how most business stakeholders tal
 
 **Efficiency vs. Productivity, precisely:** these two get conflated often enough to be worth separating explicitly. Efficiency means the *same* work costs less (headcount or hours genuinely reduced). Productivity means the *same* people produce *more* (hours are reallocated to higher-value work, not cut). A use case's Autonomy → Outcome Mapping table usually reveals which one it actually is: if the human role at the target autonomy level disappears, that's efficiency; if it shifts to reviewing exceptions or doing higher-judgment work, that's productivity. Don't claim both without being specific about which resource is actually freed and what happens to it.
 
-A use case can span more than one business category (Trade Surveillance is both Risk & Compliance and, secondarily, Productivity for the analyst) — but pick a primary one for classification, the same discipline as the Capability tag.
+A use case can span more than one business category (Trade Surveillance is both Risk & Compliance and, secondarily, Productivity for the analyst); but pick a primary one for classification, the same discipline as the Capability tag.
 
 ## Classifying the Catalog by Business Category
 
-This cross-cutting index is populated as use cases are tagged with their Outcome Categories — see each use case's header. As of this writing, tagging is complete for a representative subset (the use cases named in the table above); extending it across the full catalog in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) is ongoing — see [CONTRIBUTING.md](../CONTRIBUTING.md) if a use case you're using isn't yet classified.
+This cross-cutting index is populated as use cases are tagged with their Outcome Categories. See each use case's header. As of this writing, tagging is complete for a representative subset (the use cases named in the table above); extending it across the full catalog in [05-use-cases](../05-use-cases/benefits-eligibility-document-verification-agent.md) is ongoing, see [CONTRIBUTING.md](../CONTRIBUTING.md) if a use case you're using isn't yet classified.
 
 ## Capability × Outcome Is Not a Fixed Mapping
 
-A capability doesn't guarantee an outcome — the same capability can target different outcomes depending on what's automated. Continuous Monitoring & Flagging can target **Risk Reduced** (Trade Surveillance) or **Cost Avoided** (Predictive Maintenance) depending on what's being monitored and why. This is why each use case states its own outcome mapping explicitly (see the Autonomy → Outcome table in the [use case template](../templates/use-case-template.md)) rather than inheriting one from its capability alone.
+A capability doesn't guarantee an outcome: the same capability can target different outcomes depending on what's automated. Continuous Monitoring & Flagging can target **Risk Reduced** (Trade Surveillance) or **Cost Avoided** (Predictive Maintenance) depending on what's being monitored and why. This is why each use case states its own outcome mapping explicitly (see the Autonomy → Outcome table in the [use case template](../templates/use-case-template.md)) rather than inheriting one from its capability alone.
 
 ## How This Changes a Use Case Page
 
 Each use case now states, in addition to Function and Domain:
 - **Capability:** primary (and optionally secondary) capability from the taxonomy above
-- **Benefits:** concrete, stakeholder-specific benefits — distinct from the Value Signal's outcome categories, this is "what changes for the person doing the work" and "what changes for the business," stated plainly
-- **Agentic Design:** the single-agent architecture — what it reads, how it reasons step by step, what it produces
-- **Multi-Agent Design (where relevant):** how the workflow could decompose into multiple cooperating agents with distinct roles, if the task's complexity or scale genuinely warrants it — not every use case needs this section; a simple bounded task run by one agent shouldn't be artificially split
-- **Autonomy → Outcome Mapping:** a table showing what outcome is realistically achievable at each automation level, not just a starting point and ceiling — see the template
+- **Benefits:** concrete, stakeholder-specific benefits; distinct from the Value Signal's outcome categories, this is "what changes for the person doing the work" and "what changes for the business," stated plainly
+- **Agentic Design:** the single-agent architecture. What it reads, how it reasons step by step, what it produces
+- **Multi-Agent Design (where relevant):** how the workflow could decompose into multiple cooperating agents with distinct roles, if the task's complexity or scale genuinely warrants it, not every use case needs this section; a simple bounded task run by one agent shouldn't be artificially split
+- **Autonomy → Outcome Mapping:** a table showing what outcome is realistically achievable at each automation level, not just a starting point and ceiling: see the template
 
 ---
 

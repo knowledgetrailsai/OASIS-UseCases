@@ -7,9 +7,9 @@
 
 ## Who This Is For
 
-- **In plain terms:** a production line running multiple products has to sequence jobs to minimize changeover time (cleaning, retooling, recalibration) while still hitting delivery dates — a planner today juggles this by hand or with static rules. This agent proposes a sequence that respects every hard constraint and minimizes changeover time, with the planner approving before it goes live.
-- **For business readers:** changeover time is pure lost capacity — every hour spent retooling is an hour not producing. Small sequencing improvements compound into meaningful capacity gains without any capital investment.
-- **For technical readers:** this means integration with the production scheduling/MES system, a documented changeover-time matrix between product types, and order due-date/priority data — producing a proposed sequence for planner approval, never a live schedule change without review.
+- **In plain terms:** a production line running multiple products has to sequence jobs to minimize changeover time (cleaning, retooling, recalibration) while still hitting delivery dates. A planner today juggles this by hand or with static rules. This agent proposes a sequence that respects every hard constraint and minimizes changeover time, with the planner approving before it goes live.
+- **For business readers:** changeover time is pure lost capacity, every hour spent retooling is an hour not producing. Small sequencing improvements compound into meaningful capacity gains without any capital investment.
+- **For technical readers:** this means integration with the production scheduling/MES system, a documented changeover-time matrix between product types, and order due-date/priority data: producing a proposed sequence for planner approval, never a live schedule change without review.
 
 ## Problem / Trigger
 
@@ -17,7 +17,7 @@ Sequencing production jobs to minimize changeover time while meeting delivery co
 
 ## Agentic Automation Opportunity
 
-The agent evaluates the current order book against the documented changeover-time matrix and delivery commitments, proposes a production sequence that minimizes total changeover time while respecting every due-date and priority constraint, and explains the trade-offs of the proposal — the planner approves or adjusts before it becomes the live schedule.
+The agent evaluates the current order book against the documented changeover-time matrix and delivery commitments, proposes a production sequence that minimizes total changeover time while respecting every due-date and priority constraint, and explains the trade-offs of the proposal; the planner approves or adjusts before it becomes the live schedule.
 
 ## Boundary, Maturity & Value
 
@@ -27,7 +27,7 @@ The agent evaluates the current order book against the documented changeover-tim
 - **Exceptions:** Rush orders, equipment breakdowns mid-sequence, and any changeover-matrix gap (a product combination without documented changeover time) escalate to the planner.
 
 _Indicative scale:_
-`L1 (assist) ●○ — L2 (automate, reviewed) — L3 (automate, exception-routed) — L4 (autonomous, monitored)`
+`L1 (assist) ●○. L2 (automate, reviewed), L3 (automate, exception-routed): L4 (autonomous, monitored)`
 
 ## KPIs Influenced
 
@@ -42,8 +42,8 @@ _Indicative scale:_
 
 ## Related Use Cases
 
-- [Demand Forecasting & Replenishment Agent](demand-forecasting-replenishment-agent.md) — related planning pattern, upstream in the same operational chain
-- [Field Work Order Dispatch Agent](field-work-order-dispatch-agent.md) — related constrained-scheduling pattern, different domain
+- [Demand Forecasting & Replenishment Agent](demand-forecasting-replenishment-agent.md); related planning pattern, upstream in the same operational chain
+- [Field Work Order Dispatch Agent](field-work-order-dispatch-agent.md). Related constrained-scheduling pattern, different domain
 
 ---
 

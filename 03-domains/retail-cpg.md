@@ -4,7 +4,7 @@
 
 ## Domain Context
 
-High transaction volume, thin margins, and strong seasonality make this domain one of the most cost-sensitive — and one where [Cost Density](https://github.com/knowledgetrailsai/oasis-fulcrum/blob/main/04-measurement-and-observability/cost-value-density.md) discipline matters most, since per-unit AI cost must stay well below per-unit transaction value.
+High transaction volume, thin margins, and strong seasonality make this domain one of the most cost-sensitive, and one where [Cost Density](https://github.com/knowledgetrailsai/oasis-fulcrum/blob/main/04-measurement-and-observability/cost-value-density.md) discipline matters most, since per-unit AI cost must stay well below per-unit transaction value.
 
 ## Most Relevant Functions
 

@@ -14,7 +14,7 @@ Prior authorization requests require assembling clinical documentation against p
 
 ## Agentic Automation Opportunity
 
-The agent identifies the service requiring authorization, retrieves the relevant chart documentation and payer policy, assembles a complete request package, submits it through the payer's portal or API, and tracks status — escalating denials, missing documentation, or ambiguous medical-necessity criteria to clinical staff rather than resolving them itself.
+The agent identifies the service requiring authorization, retrieves the relevant chart documentation and payer policy, assembles a complete request package, submits it through the payer's portal or API, and tracks status. Escalating denials, missing documentation, or ambiguous medical-necessity criteria to clinical staff rather than resolving them itself.
 
 ## Benefits
 
@@ -26,12 +26,12 @@ The agent identifies the service requiring authorization, retrieves the relevant
 
 - **Inputs read:** the chart documentation for the service requiring authorization, and the relevant payer policy.
 - **Reasoning steps:** identify the service requiring authorization → retrieve the relevant chart documentation and payer policy → assemble a complete request package → submit it through the payer's portal or API → track status → escalate denials, missing documentation, or ambiguous medical-necessity criteria to clinical staff.
-- **Tools/actions available:** read access to chart documentation and payer policy; a write/submit action limited to the assembled request package — never a medical-necessity judgment or unassisted appeal.
+- **Tools/actions available:** read access to chart documentation and payer policy; a write/submit action limited to the assembled request package, never a medical-necessity judgment or unassisted appeal.
 - **Output produced:** a submitted, complete authorization request package, or an escalation for clinical judgment.
 
 ## Multi-Agent Design (where relevant)
 
-Not needed as a default — documentation assembly and submission form one bounded, sequential task. Per-payer submission format differences could warrant a **per-payer submission agent** at very high volume across many payers, feeding a shared **documentation-assembly agent**, but this is a scaling optimization, not a core requirement.
+Not needed as a default: documentation assembly and submission form one bounded, sequential task. Per-payer submission format differences could warrant a **per-payer submission agent** at very high volume across many payers, feeding a shared **documentation-assembly agent**, but this is a scaling optimization, not a core requirement.
 
 ## Autonomy → Outcome Mapping
 
@@ -51,7 +51,7 @@ Measure submission completeness, first-pass approval rate, turnaround time, and 
 
 ## Related Use Cases
 
-- [Invoice Processing & 3-Way Match Agent](invoice-processing-3way-match-agent.md) — related document-assembly-and-submit pattern
+- [Invoice Processing & 3-Way Match Agent](invoice-processing-3way-match-agent.md); related document-assembly-and-submit pattern
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Why This Function Is a Strong Fit
 
-Content generation, personalization at scale, and spend allocation are all pattern-rich, data-driven tasks — strong agentic fits — while brand voice and campaign strategy remain human-led.
+Content generation, personalization at scale, and spend allocation are all pattern-rich, data-driven tasks. Strong agentic fits, while brand voice and campaign strategy remain human-led.
 
 ## Use Cases in This Function
 
@@ -12,7 +12,7 @@ Content generation, personalization at scale, and spend allocation are all patte
 |---|---|---|
 | [Campaign Content & Personalization Agent](../05-use-cases/campaign-content-personalization-agent.md) | Synthesis & Drafting | L1 → L2 |
 
-Other credible patterns (spend/channel-mix optimization, audience segmentation, competitive signal monitoring) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Other credible patterns (spend/channel-mix optimization, audience segmentation, competitive signal monitoring) aren't yet written up as full use cases: see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Domain Applicability
 

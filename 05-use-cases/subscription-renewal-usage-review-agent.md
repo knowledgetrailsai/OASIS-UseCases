@@ -11,7 +11,7 @@ Upcoming renewals require synthesizing product usage, support history, and contr
 
 ## Agentic Automation Opportunity
 
-The agent monitors usage trends and support signals against contract terms as renewal dates approach, drafts a renewal risk or expansion assessment with supporting evidence, and either queues a recommended action for the account owner or sends a pre-approved, low-touch renewal notice for smaller accounts — never itself negotiating terms or committing pricing.
+The agent monitors usage trends and support signals against contract terms as renewal dates approach, drafts a renewal risk or expansion assessment with supporting evidence, and either queues a recommended action for the account owner or sends a pre-approved, low-touch renewal notice for smaller accounts. Never itself negotiating terms or committing pricing.
 
 ## Boundary, Maturity & Value
 
@@ -26,7 +26,7 @@ Measure risk-flag precision against actual renewal outcomes, expansion-recommend
 
 ## Related Use Cases
 
-- [Churn Prevention Agent](churn-prevention-agent.md) — closely related pattern, different function
+- [Churn Prevention Agent](churn-prevention-agent.md), closely related pattern, different function
 - [Proposal & Quote Generation Agent](proposal-quote-generation-agent.md)
 
 ---

@@ -4,7 +4,7 @@
 
 ## Why This Function Is a Strong Fit
 
-Procurement is document-heavy, rule-bound, and high-volume — three traits that make it consistently one of the earliest and highest-ROI targets for agentic automation across nearly every industry.
+Procurement is document-heavy, rule-bound, and high-volume. Three traits that make it consistently one of the earliest and highest-ROI targets for agentic automation across nearly every industry.
 
 ## Use Cases in This Function
 
@@ -13,7 +13,7 @@ Procurement is document-heavy, rule-bound, and high-volume — three traits that
 | [Purchase Requisition & Approval Agent](../05-use-cases/purchasing-requisition-approval-agent.md) | Classification & Routing | L2 → L3 |
 | [Supplier Risk Monitoring Agent](../05-use-cases/supplier-risk-monitoring-agent.md) | Continuous Monitoring & Flagging | L1 → L2 |
 
-Other credible patterns (spend classification/budget reconciliation, RFP/RFQ response drafting) aren't yet written up as full use cases — see [CONTRIBUTING.md](../CONTRIBUTING.md). Contract-term extraction is closely related to [Legal & Compliance: Contract Review](legal-compliance.md).
+Other credible patterns (spend classification/budget reconciliation, RFP/RFQ response drafting) aren't yet written up as full use cases, see [CONTRIBUTING.md](../CONTRIBUTING.md). Contract-term extraction is closely related to [Legal & Compliance: Contract Review](legal-compliance.md).
 
 ## Domain Applicability
 
